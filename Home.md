@@ -7,12 +7,12 @@ Disclaimers
 
 Main features
 
-Introduction [*](Introduction)
+Introduction [(+)](Introduction)
 
-* [Syntax and coding Style] (./Introduction/Syntax and coding Style)
-* [Keywords] (./Introduction/Keywords)
-* [Structure of the program] (./Introduction/Structure of the program)
-* [Compiler directives] (./Introduction/Compiler directives)
+* [Syntax and coding Style](./Introduction/Syntax and coding Style)
+* [Keywords](./Introduction/Keywords)
+* [Structure of the program](./Introduction/Structure of the program)
+* [Compiler directives](./Introduction/Compiler directives)
 *
 
 Variables and data types
@@ -20,7 +20,7 @@ Variables and data types
 * Language data types
 * Simple user-defined data types
 * Expressions and operators
-* Type casting
+* Type-casting
 * Pointers
 *
 
@@ -49,8 +49,8 @@ Advanced features
 * Templates / Generics
 *
 
-Libraries [+](./Libraries)
+Libraries [(+)](./Libraries)
 * [Basic](./Libraries/Basic)
 
-Contributors [+](./Contributors)
+Contributors [(+)](./Contributors)
 
