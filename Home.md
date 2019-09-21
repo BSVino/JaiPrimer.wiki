@@ -1,7 +1,7 @@
 # Welcome to the JaiPrimer wiki!
 
 #### [Introduction](./Introduction)
-* [Philosophy](./Philosphy)
+* [Philosophy](./Philosophy)
 * [Why Jay?](./Why-Jay)
 
 [Disclaimers](./Disclaimers)
