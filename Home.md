@@ -1,8 +1,8 @@
 # Welcome to the JaiPrimer wiki!
 
-[Introduction](./introduction)
+[Introduction](./Introduction)
 
-Disclaimers
+[Disclaimers](./Disclaimers)
 
 Main features
  
