@@ -1,6 +1,3 @@
-Brief Description
------------------
-
 In short, Jai could be described as a modern replacement for C, totally alternative to C++.
 
 Some of the main features:
