@@ -7,12 +7,12 @@ Disclaimers
 
 Main features
 
-Introduction
+Introduction [*](Introduction)
 
-* Syntax and coding Style
-* Keywords
-* Structure of the program
-* Compiler directives
+* [Syntax and coding Style] (./Introduction/Syntax and coding Style)
+* [Keywords] (./Introduction/Keywords)
+* [Structure of the program] (./Introduction/Structure of the program)
+* [Compiler directives] (./Introduction/Compiler directives)
 *
 
 Variables and data types
