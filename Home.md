@@ -1,13 +1,12 @@
-Welcome to the JaiPrimer wiki!
+# Welcome to the JaiPrimer wiki!
 
-
-Introduction
+[Introduction](./introduction)
 
 Disclaimers
 
 Main features
 
-Introduction [(+)](Introduction)
+Language basics [(+)](./language-basics)
 
 * [Syntax and coding Style](./Introduction/#syntax-and-coding-style)
 * [Keywords](./Introduction/#keywords)
