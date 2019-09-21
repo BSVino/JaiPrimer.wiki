@@ -4,7 +4,7 @@
 
 [Disclaimers](./Disclaimers)
 
-[Brief description](./Brief Description)
+[Brief description](./Brief-Description)
  
 #### [Language basics](./language-basics)
 
