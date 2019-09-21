@@ -1,7 +1,3 @@
-# Good to know
-Before starting to learn about Jai it is mandatory to have a good understanding of some concepts, acronyms, terms and coding methodologies.
-Since this is a primer the following is a brief and schematic list that you can use to get further information before starting.
-
 ## Acronyms
 OOP - Object-oriented Design
 DOD - Data-Oriented Design
@@ -36,7 +32,7 @@ A special procedure used for deletion of data structures (classes) and deallocat
 ### Inheritance
 Extension of a data structure by the creation of a derived more specialized version in OOP.
 ### Composition
-Extension of a data structure by aggregation/sum of different data structures. In functional languages is used to describe composition of functions.
+Extension of a data structure by aggregation/sum of different data structures. In functional languages is used to describe the composition of simple functionalities to get more complex algorithms.
 ### Execution context
 Special data structure specific of Jai that holds a reduced version of the global scope with preallocated utility data pools 
 ### Memory pool
