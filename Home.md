@@ -1,6 +1,7 @@
 # Welcome to the JaiPrimer wiki!
 
-[Introduction](./Introduction)
+#### [Introduction](./Introduction)
+* [Philosophy](./Philosphy)
 
 [Disclaimers](./Disclaimers)
 
