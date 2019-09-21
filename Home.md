@@ -8,7 +8,7 @@
 
 [Brief description](./Brief-Description)
  
-#### [Language basics](./language-basics)
+#### Language basics
 
 * [Before starting](./before-starting)
 * [Syntax and coding Style](./language-basics/#syntax-and-coding-style)
