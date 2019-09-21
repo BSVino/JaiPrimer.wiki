@@ -14,7 +14,7 @@
 * [Compiler directives](./language-basics/#compiler-directives)
 *
 
-Variables and data types
+#### Variables and data types
 * Variables and assignments
 * Language data types
 * Simple user-defined data types
@@ -23,13 +23,13 @@ Variables and data types
 * Pointers
 *
 
-Statements
+#### Statements
 * If
 * For
 * While
 *
 
-Procedures and functions
+#### Procedures and functions
 * Declarations
 * Arguments / Parameters
 * Return values
@@ -38,18 +38,18 @@ Procedures and functions
 * Lambdas
 * 
 
-Aggregated data types
+#### Aggregated data types
 * Arrays
 * Strings
 * Composition of Structs
 *
 
-Advanced features
+#### Advanced features
 * Templates / Generics
 *
 
-Libraries [(+)](./Libraries)
+#### [Libraries](./Libraries)
 * [Basic](./Libraries/#basic)
 
-Contributors [(+)](./Contributors)
+#### [Primer Contributors](./Contributors)
 
