@@ -14,7 +14,7 @@ Some of the main features:
 
 - **Integrated build process** – No use of external or additional tools: the build process and its parameters are specified in the source code itself, via normal functions that the compiler understands.
 
-- **Data-oriented design features** – The language is aimed toward efficient bulk data manipulation, and transformation of data streams, instead than focusing on data owners behavior abstractions, typical of so-called OOP languages. 
+- **Data-oriented design features** – The language is aimed toward efficient bulk data manipulation, and transformation of data streams, instead than focusing on data ownership abstractions, typical of so-called OOP languages. 
 
 - **Introspection and run-time type information** – Static type information for every data type is available at runtime and can be used conveniently by the programmer to implement features available in other dynamically typed languages.
 
