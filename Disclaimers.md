@@ -3,3 +3,9 @@ Unless otherwise noted, at the time of the editing, everything described in thes
 The content of these documents is meant to be updated by the [contributors](./contributors) and by the community of the followers of the programming language until the creator will, eventually and hopefully, release an official version. 
 
 Especially if enough people "will bother him enough" (cit.). 
+
+---
+### Navigate 
+* [Home](./) 
+* [Back: Why Jay?](./Why-jay) 
+* [Next: Brief Description](./Brief-Description)
