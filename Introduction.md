@@ -1,1 +1,13 @@
-Introduction
+## Syntax and coding Style
+...
+
+## Keywords
+...
+
+## Structure of the program
+...
+
+## Compiler directives
+...
+
+*
