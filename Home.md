@@ -49,7 +49,8 @@ Advanced features
 * Templates / Generics
 *
 
-Libraries
+[Libraries](./Libraries)
+*Basic
 
 Contributors
 
