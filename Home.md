@@ -5,8 +5,8 @@
 Disclaimers
 
 Main features
-
-Language basics [(+)](./language-basics)
+ 
+#### [Language basics](./language-basics)
 
 * [Syntax and coding Style](./language-basics/#syntax-and-coding-style)
 * [Keywords](./language-basics/#keywords)
