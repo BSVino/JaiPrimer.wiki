@@ -1,4 +1,4 @@
-What is it?
+### What is it?
 Jai is a high-level programming language developed by [_Jonathan Blow_](https://en.wikipedia.org/wiki/Jonathan_Blow), creator of indie games [_Braid_](https://en.wikipedia.org/wiki/Braid_(video_game)) and [_The Witness_](https://en.wikipedia.org/wiki/The_Witness_(2016_video_game)), a language that allows the programmer "to reach the heaven keeping the feet on the ground" (cit.). 
 
 ### Language type
