@@ -4,7 +4,7 @@
 
 [Disclaimers](./Disclaimers)
 
-Main features
+[Brief description](./Brief Description)
  
 #### [Language basics](./language-basics)
 
