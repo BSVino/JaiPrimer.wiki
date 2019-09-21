@@ -1,34 +1,22 @@
-#### [Introduction](./Introduction)
-* [Philosophy](./Philosophy)
-* [Why Jay?](./Why-Jay)
+#### [Home](./)
 
-[Disclaimers](./Disclaimers)
-
-[Brief description](./Brief-Description)
- 
-#### Language basics
-
-* [Before starting](./before-starting)
+#### [Language basics](./home/language-basics)
 * [Syntax and coding Style](./language-basics/#syntax-and-coding-style)
 * [Keywords](./language-basics/#keywords)
 * [Structure of the program](./language-basics/#structure-of-the-program)
 * [Compiler directives](./language-basics/#compiler-directives)
-
-#### Variables and data types
+#### [Variables and data types](./home/variables-and-data-types)
 * Variables and assignments
 * Language data types
 * Simple user-defined data types
 * Expressions and operators
 * Type-casting
 * Pointers
-*
-
 #### Statements
 * If
 * For
 * While
 *
-
 #### Procedures and functions
 * Declarations
 * Arguments / Parameters
@@ -37,21 +25,16 @@
 * Advanced features
 * Lambdas
 * 
-
 #### Aggregated data types
 * Arrays
 * Strings
 * Composition of Structs
 *
-
 #### Advanced features
 * Templates / Generics
 *
-
 #### [Libraries](./Libraries)
 * [Basic](./Libraries/#basic)
-
 #### [Glossary](./Glossary)
 
-#### [Primer Contributors](./Contributors)
 
