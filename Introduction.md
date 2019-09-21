@@ -21,3 +21,8 @@ The creator interacts with the community, through the chat of his [twitch channe
 
 ### Expectations
 The expectations upon this programming language were very high because of the overall ambitiousness of the project. The creator had already spoken of it in public in many conferences all around the world getting extremely positive feedback. But the development time is getting longer and longer. Mr. Blow is famous for his harsh rantings on many arguments, and for the extreme attention to the details that he strives to give, for granting the quality of his productions. Accordingly, he stated many times that he wants to give to the community something already rock solid to use. Despite this, he announced at least a couple of times in the past, imminent restricted beta release.  And since this hasn't happened yet for years, maybe the hype is cooling down.
+
+---
+### Navigate 
+* [Home](./) 
+* [Next: Why jay?](./Why-Jay)
