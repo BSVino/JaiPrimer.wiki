@@ -41,4 +41,4 @@ The compiler gives advanced code statistics using also a graphic representation 
 ### Navigate 
 * [Home](./) 
 * [Back: Disclaimers](./Disclaimers) 
-* [Next: Language Basics](./Language-Basics)
+* [Next: Before starting](./Before-starting)
