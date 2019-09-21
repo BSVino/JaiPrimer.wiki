@@ -17,4 +17,8 @@ Those are strong languages, but none of them contain the right combination of fe
 The idea behind Jai is to develop a new language with the qualities that game programmers need, and without the qualities they don’t.
 
 
-<[Previous](./Philosphy)-[Next]()>
+---
+### Navigate 
+* [Home](./) 
+* [Back: Philosophy](./Philosophy) 
+* [Next: Disclaimers](./Disclaimers)
