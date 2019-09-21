@@ -1,12 +1,12 @@
 ## Acronyms
-OOP - Object-oriented Design
-DOD - Data-Oriented Design
-DDD - Data-Driven Design
-TDD - Test-Driven Design
-RAII - ... 
-RTTI - Run time type information 
-AOS - Array of structures
-SOA - Structure of arrays
+- OOP - Object-oriented Design
+- DOD - Data-Oriented Design
+- DDD - Data-Driven Design
+- TDD - Test-Driven Design
+- RAII - ... 
+- RTTI - Run time type information 
+- AOS - Array of structures
+- SOA - Structure of arrays
 
 ## Terminology
 ### Factoring
