@@ -1,0 +1,1 @@
+These documents were verified using [Grammarly](https://app.grammarly.com/) free browser plugin for Chrome. Please use some spell checker before submitting new content.
