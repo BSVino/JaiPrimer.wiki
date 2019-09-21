@@ -3,10 +3,9 @@
 #### [Introduction](./Introduction)
 * [Philosophy](./Philosophy)
 * [Why Jay?](./Why-Jay)
-
-[Disclaimers](./Disclaimers)
-
-[Brief description](./Brief-Description)
+* [Disclaimers](./Disclaimers)
+* [Brief description](./Brief-description)
+* [Raw material](./Raw-material)
  
 #### Language basics
 
