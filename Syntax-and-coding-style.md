@@ -1,26 +1,28 @@
 ## A tiny taste of the language
 
-Some comments
+### Comments
 ```
 // Simple one line comment
 /* Multi line comment */
 /* A strange /* nested */ comment */ 
 ```
-Some constants
+### Constants
 ``` cpp
 RED::0x04586;
 PI::3.14;
 PLAYER::"Unnamed";
 ```
+Prefer using all upper case naming;
 
-Some variables
+### Variables
 ``` cpp
 counter : int;
 mode := 10;
 area : float = r * r * PI;
 ```
+Prefer using all lower case naming convention;
 
-Some procedures
+### Procedures
 ``` cpp
 main_loop(){
   while 1 {
@@ -35,8 +37,9 @@ do_something :: (what: string){
   printf("I'm doing: %", what); 
 }
 ```
+Prefer using snake case naming convention for all the compound terms
 
-Some functions
+### Functions
 ``` cpp
 square :: (val: float) -> float {
   return val * val;
