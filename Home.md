@@ -53,5 +53,7 @@
 #### [Libraries](./Libraries)
 * [Basic](./Libraries/#basic)
 
+#### [Glossary](./Glossary)
+
 #### [Primer Contributors](./Contributors)
 
