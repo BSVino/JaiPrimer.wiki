@@ -9,7 +9,7 @@ Main features
 
 Introduction [(+)](Introduction)
 
-* [Syntax and coding Style](./Introduction/Syntax and coding Style)
+* [Syntax and coding Style](./Introduction/Syntax%20and%20coding%20Style)
 * [Keywords](./Introduction/Keywords)
 * [Structure of the program](./Introduction/Structure of the program)
 * [Compiler directives](./Introduction/Compiler directives)
