@@ -1,7 +1,7 @@
 ## A tiny taste of the language
 
 Some comments
-``` cpp
+```
 // Simple one line comment
 /* Multi line comment */
 /* A strange /* nested */ comment */ 
@@ -20,7 +20,7 @@ mode := 10;
 area : float = r * r * PI;
 ```
 
-Some procedure
+Some procedures
 ``` cpp
 main_loop(){
   while 1 {
@@ -41,14 +41,26 @@ Some functions
 square :: (val: float) -> float {
   return val * val;
 }
+
 circle_area:: (radious: float) -> float {
   return radious * radious * PI;
 }
 ```
 
-Some aggregated data types variables
+Some aggregated data type usage
 ``` cpp
-struct {
+Spring :: struct {
+  relaxed_length : float; // millimeters
+  theta          : float; // N/m
+  force          : float; // N
+  current_length : float; // mm
+}
+a_spring: Spring;
+using a_spring {
+  relaxed_length := 100;
+  theta := 1000.0;
+  force := 25;
+  current_length = theta / relaxed_length * force + relaxed_lenght; 
 }
 
 
