@@ -10,11 +10,11 @@
  
 #### [Language basics](./language-basics)
 
+* [Before starting](./before-starting)
 * [Syntax and coding Style](./language-basics/#syntax-and-coding-style)
 * [Keywords](./language-basics/#keywords)
 * [Structure of the program](./language-basics/#structure-of-the-program)
 * [Compiler directives](./language-basics/#compiler-directives)
-*
 
 #### Variables and data types
 * Variables and assignments
