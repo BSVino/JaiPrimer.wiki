@@ -1,1 +1,0 @@
-Main features at a glance
