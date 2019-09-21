@@ -4,6 +4,8 @@ The content of these documents is meant to be updated by the [contributors](./co
 
 Especially if enough people "will bother him enough" (cit.). 
 
+These documents follow the same principle idea behind Jai: "experiment and try to get the things done quick-and-dirty". So there will be many drafted and missing parts, full of errors. Since this is a wiki instead than ranting, pulling requests, forking or branching, if you are interested please contribute!
+
 ---
 ### Navigate 
 * [Home](./) 
