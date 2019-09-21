@@ -9,10 +9,10 @@ Main features
 
 Introduction [(+)](Introduction)
 
-* [Syntax and coding Style](./Introduction/Syntax%20and%20coding%20Style)
-* [Keywords](./Introduction/Keywords)
-* [Structure of the program](./Introduction/Structure of the program)
-* [Compiler directives](./Introduction/Compiler directives)
+* [Syntax and coding Style](./Introduction/#syntax-and-coding-style)
+* [Keywords](./Introduction/#keywords)
+* [Structure of the program](./Introduction/#structure-of-the-program)
+* [Compiler directives](./Introduction/#compiler-directives)
 *
 
 Variables and data types
@@ -50,7 +50,7 @@ Advanced features
 *
 
 Libraries [(+)](./Libraries)
-* [Basic](./Libraries/Basic)
+* [Basic](./Libraries/#basic)
 
 Contributors [(+)](./Contributors)
 
