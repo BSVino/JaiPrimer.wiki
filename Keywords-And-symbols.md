@@ -68,6 +68,6 @@ The symbols are almost related to operators
 |->       | Function return types
 |#        | Compiler directive statement 
 |:        | Explicit rename of the iterator (Depends on the context)
-|~        | !!! Seen a couple of times. Dunno what the hell is that !!!
+|~        | !!! Seen a couple of times in bitwise operations. Dunno what the hell is that !!!
 |`        | Backtick Declare an entity from an outer scope
 
