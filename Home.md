@@ -11,8 +11,8 @@
 
 * [Before starting](./before-starting)
 * [Syntax and coding Style](./syntax-and-coding-style)
-* [Keywords and symbols](./keywords-and-symbols)
-* [Structure of the program](./structure-of-the-program)
+* [Reserved words](./reserved-words)
+* [Symbols](./symbols)
 * [Compiler directives](./compiler-directives)
 
 #### Variables and data types
