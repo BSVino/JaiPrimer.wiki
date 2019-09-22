@@ -3,17 +3,18 @@ The Jay language contains a relatively small set of reserved keywords:
 
 * if
 * else
+* case
 * struct
 * enum
 * for
 * while
-* break 
+* break
+* continue
 * it
 * it_index
 * defer
 * return
 * using
-* continue
 * true
 * false
 * bool
@@ -29,7 +30,7 @@ The symbols are almost related to operators
 |;        | End of statement
 |.        | Navigation to contained data fragment
 |,        | List element separator
-|:        | Declaration with the type defined explicitly by the programmer
+|:        | Declaration with the type defined explicitly by the programmer (Depends on the context)
 |::       | Constant declaration and assignment with data type inferred by the compiler
 |:-       | Declaration and assignment with data type inferred by the compiler
 |""       | Static string declaration
@@ -66,4 +67,7 @@ The symbols are almost related to operators
 |<<       | Pointer explicit de-referentiation
 |->       | Function return types
 |#        | Compiler directive statement 
+|:        | Explicit rename of the iterator (Depends on the context)
+|~        | !!! Seen a couple of times. Dunno what the hell is that !!!
+|`        | Backtick Declare an entity from an outer scope
 
