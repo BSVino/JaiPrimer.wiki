@@ -19,7 +19,7 @@ The capability of getting data type information at runtime.
 ### Reflection
 Same as introspection used often in languages like C#, Java or JS.
 ### Metaprogramming [^](https://en.wikipedia.org/wiki/Metaprogramming)
-The capability of the software to rewrite itself by the meaning of the compiler.
+The capability of the software to rewrite itself by the means of the compiler.
 ### Deferred execution
 Execution in stacked reverse order at the end of the current scope.
 ### Scope
