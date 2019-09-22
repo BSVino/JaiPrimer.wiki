@@ -11,19 +11,21 @@ At the very first beginning, the Jay language was somewhat similar to C with som
 ```
 ### Constants
 ``` cpp
-RED::0x04586;
-PI::3.14;
-PLAYER::"Unnamed";
+RED    :: 0x04586;
+PI     :: 3.14;
+PLAYER :: "Unnamed";
 ```
-Prefer using all upper case naming;
+Style: prefer using all upper case naming convention;
 
 ### Variables
 ``` cpp
-counter : int;
-mode := 10;
-area : float = r * r * PI;
+counter     : int;    // Signed 32 bit integer
+key         : s64;    // Signed 64 bit integer
+flags       : u8;     // Unsigned 8 bit integer 
+mode        := 10;    // int automatically inferred by the compiler
+area        : float = r * r * PI;  // Single precision 32 bit floating point 
 ```
-Prefer using all lower case naming convention;
+Style: Prefer using all lower case naming convention;
 
 ### Procedures
 ``` cpp
@@ -40,7 +42,7 @@ do_something :: (what: string){
   printf("I'm doing: %", what); 
 }
 ```
-Prefer using snake case naming convention for all the compound terms
+Style: prefer using snake case naming convention for all the compound terms
 
 ### Functions
 ``` cpp
@@ -69,6 +71,7 @@ using a_spring {
   current_length = theta / relaxed_length * force + relaxed_lenght; 
 }
 
+Style: prefer using capitalization for the first letter of the user-defined type.
 
 ```
 
