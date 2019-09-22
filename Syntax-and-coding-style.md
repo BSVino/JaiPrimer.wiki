@@ -1,6 +1,6 @@
 ## A tiny taste of the language
 
-At the very first beginning, the Jay language was somewhat similar to C with some funny constructs. Now that is more mature al lot of weird syntax started to appear so as a first impact you can get a bit confused.
+At the very first beginning, the Jay language was somewhat similar to C with some funny constructs. Now that is more mature a lot of weird syntaxes started to appear so as a first impact you can get a bit confused.
 
 
 ### Comments
@@ -33,8 +33,15 @@ temp        : string - "Convert to:";  // A standard native string
 
 ### Procedures
 ``` cpp
-main_loop(){
-  while 1 {
+
+// Define a procedure without arguments
+do_something :: (what: string){
+  printf("I'm doing: %", what); 
+}
+
+// Another procedure
+main_loop :: (){
+  while !should_exit {
     get_user_input();
     simulate();
     render();
@@ -42,20 +49,20 @@ main_loop(){
   }
 }
 
-do_something :: (what: string){
-  printf("I'm doing: %", what); 
-}
 ```
 *Style*: prefer using snake case naming convention for all the compound terms
 
 ### Functions
 ``` cpp
+
+// Define a simple function
 square :: (val: float) -> float {
   return val * val;
 }
 
-circle_area:: (radious: float) -> float {
-  return radious * radious * PI;
+// Define a function with multiple results
+circle_area:: (radious: float) -> float, bool {
+  return square(radious) * PI, radious > 0 ;
 }
 ```
 
