@@ -19,11 +19,15 @@ Style: prefer using all upper case naming convention;
 
 ### Variables
 ``` cpp
+
+// Unassigned declarations will be initialized to default values unless specifid
 counter     : int;    // Signed 32 bit integer
 key         : s64;    // Signed 64 bit integer
 flags       : u8;     // Unsigned 8 bit integer 
-mode        := 10;    // int automatically inferred by the compiler
-area        : float = r * r * PI;  // Single precision 32 bit floating point 
+// Declarations and assignements
+mode        := 10;                     // Type int automatically inferred by the compiler
+area        : float = r * r * PI;      // Single precision 32 bit floating point
+temp        : string = "Convert to:";  // A standard native string
 ```
 Style: Prefer using all lower case naming convention;
 
