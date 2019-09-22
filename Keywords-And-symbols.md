@@ -44,7 +44,7 @@ The symbols are almost related to operators
 |\|\|       | Logic OR operator
 |\|        | Bitwise OR operator
 |\|-      | Bitwise OR and assignment operator
-|{ }|      | Scope delimitation
-|[ ]|      | Array
-|( )|      | List of values
+|\{ \}|      | Scope delimitation
+|\[ \]|      | Array
+|\( \)|      | List of values
 |\*       | Pointer type declaration (Depend on the context)
