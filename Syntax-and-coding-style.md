@@ -98,7 +98,7 @@ using a_spring {
 ### Collection data types
 ``` cpp
 
-// define a new static array on the stack utomatically initialized to zeroes
+// define a new static array on the stack automatically initialized to zeroes
 storage : [50] int;
 // assign a value by index
 storage[0] = 20;
