@@ -25,9 +25,9 @@ counter     : int;    // Signed 32 bit integer
 key         : s64;    // Signed 64 bit integer
 flags       : u8;     // Unsigned 8 bit integer 
 // Declarations and assignements
-mode        :- 10;                     // Type int automatically inferred by the compiler
-area        : float - r * r * PI;      // Single precision 32 bit floating point
-temp        : string - "Convert to:";  // A standard native string
+mode        := 10;                     // Type int automatically inferred by the compiler
+area        : float = r * r * PI;      // Single precision 32 bit floating point
+temp        : string = "Convert to:";  // A standard native string
 ```
 *Style*: Prefer using all lower case naming convention;
 
@@ -84,16 +84,35 @@ Spring :: struct {
 a_spring : Spring;
 
 // use dot notation to access the fields
-a_spring.relaxed_length - 100;
+a_spring.relaxed_length = 100;
 
 // or use the using keyword
 using a_spring {
-  theta - 1000.0;
-  force - 25;
-  current_length - theta / relaxed_length * force + relaxed_lenght; 
+  theta = 1000.0;
+  force = 25;
+  current_length = theta / relaxed_length * force + relaxed_lenght; 
 }
 
 ```
+
+### Collection data types
+``` cpp
+
+// define a new static array on the stack utomatically initialized to zeroes
+storage : [50] int;
+// assign a value by index
+storage[0] = 20;
+
+// define a variable-length array and allocate it on the heap
+coefficients: [..] float;
+// deallocate at the end of the scope
+defer coefficients;
+
+// define a list of constant values
+verbs: [] string (:string: "put","get","post","delete");
+
+```
+
 ---
 ### Navigate 
 * [Home](./) 
