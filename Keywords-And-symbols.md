@@ -74,7 +74,7 @@ The symbols are almost related to operators
 |~        | !!! Seen a couple of times in bitwise operations. Dunno what the hell is that !!!
 |`        | Backtick Declare an entity from an outer scope
 |xx       | !!! Seen a couple of times... Dunno what the hell is that !!!
-|---      | Explicit not initialized value
+|---      | Explicitly not initialized
 |@        | Serialization decorator statement
 |$        | Polymorphic Type declaration in function argument 
 
@@ -82,4 +82,6 @@ The symbols are almost related to operators
 |Directive         | Meaning
 |---               |---
 | #import          | ...   
-| #insert          | ...      
+| #insert          | ...   
+| #expand          | ...   
+| #poke_name       | ...
