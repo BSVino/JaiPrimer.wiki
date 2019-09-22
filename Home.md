@@ -11,7 +11,7 @@
 
 * [Before starting](./before-starting)
 * [Syntax and coding Style](./syntax-and-coding-style)
-* [Keywords](./keywords)
+* [Keywords and symbols](./keywords-and-symbols)
 * [Structure of the program](./structure-of-the-program)
 * [Compiler directives](./compiler-directives)
 
