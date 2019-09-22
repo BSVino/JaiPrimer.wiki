@@ -1,7 +1,6 @@
 #### [Home](./)
 
 #### [Language basics](./#language-basics)
-* [Syntax and coding Style](./language-basics/#syntax-and-coding-style)
 * [Reserved words](./reserved-words)
 * [Symbols](./symbols)
 * [Compiler directives](./compiler-directives)
