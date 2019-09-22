@@ -26,6 +26,7 @@ The symbols are almost related to operators
 |---      | ---
 |;        | End of statement
 |.        | Navigation to contained data fragment
+|,        | List element separator
 |:        | Declaration with the type defined explicitly by the programmer
 |::       | Constant declaration and assignment with data type inferred by the compiler
 |:-       | Declaration and assignment with data type inferred by the compiler
@@ -61,4 +62,6 @@ The symbols are almost related to operators
 |\( \)    | List of values
 |\*       | Pointer type declaration (Depend on the context)
 |<<       | Pointer explicit de-referentiation
+|->       | Function return types
+|#        | Compiler directive statement 
 
