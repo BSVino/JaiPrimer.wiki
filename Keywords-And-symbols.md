@@ -76,4 +76,10 @@ The symbols are almost related to operators
 |xx       | !!! Seen a couple of times... Dunno what the hell is that !!!
 |---      | Explicit not initialized value
 |@        | Serialization decorator statement
+|$        | Polymorphic Type declaration in function argument 
 
+## Compiler directives
+|Directive         | Meaning
+|---               |---
+| #import          | ...   
+| #insert          | ...      
