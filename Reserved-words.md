@@ -28,5 +28,5 @@ The Jay language contains a relatively small set of reserved keywords:
 ---
 ### Navigate 
 * [Home](./) 
-* [Back: Keywords and symbols](./Keywords-and-symbols)
+* [Back: Syntax and coding style](./syntax-and-coding-style)
 * [Next: Symbols](./Symbols)
