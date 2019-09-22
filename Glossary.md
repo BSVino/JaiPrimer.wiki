@@ -8,20 +8,28 @@
 - SOA - Structure of arrays
 
 ## Terminology
+
 ### Factoring
 Evolution of the code through iterative modifications, compilation, quick testing 
+
 ### Refactoring
-Modification of the code aimed to get better performance by using different algorithms. In other languages or in some code editors means contextual renaming through smart search & replace. 
-### Type inference [^](https://en.wikipedia.org/wiki/Type_inference)
+Modification of the code aimed to get better performance by using different algorithms. In other languages or in some code editors means contextual renaming through smart search & replace.
+
+### Type inference [wikipedia](https://en.wikipedia.org/wiki/Type_inference)
 The capability of the compiler to infer the type of a variable by its content or its assignment
-### Introspection [^](https://en.wikipedia.org/wiki/Reflection_(computer_programming))
+
+### Introspection [wikipedia](https://en.wikipedia.org/wiki/Reflection_(computer_programming))
 The capability of getting data type information at runtime.
+
 ### Reflection
 Same as introspection used often in languages like C#, Java or JS.
-### Metaprogramming [^](https://en.wikipedia.org/wiki/Metaprogramming)
+
+### Metaprogramming [wikipedia](https://en.wikipedia.org/wiki/Metaprogramming)
 The capability of the software to rewrite itself by the means of the compiler.
+
 ### Deferred execution
 Execution in stacked reverse order at the end of the current scope.
+
 ### Scope
 ...
 ### Procedure
