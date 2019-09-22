@@ -34,12 +34,12 @@ temp        : string - "Convert to:";  // A standard native string
 ### Procedures
 ``` cpp
 
-// Define a procedure without arguments
+// Define a procedure with arguments
 do_something :: (what: string){
   printf("I'm doing: %", what); 
 }
 
-// Another procedure
+// Another procedure without arguments
 main_loop :: (){
   while !should_exit {
     get_user_input();
