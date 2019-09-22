@@ -10,14 +10,15 @@
 #### Language basics
 
 * [Before starting](./before-starting)
-* [Syntax and coding Style](./language-basics/#syntax-and-coding-style)
-* [Keywords](./language-basics/#keywords)
-* [Structure of the program](./language-basics/#structure-of-the-program)
-* [Compiler directives](./language-basics/#compiler-directives)
+* [Syntax and coding Style](./syntax-and-coding-style)
+* [Keywords](./keywords)
+* [Structure of the program](./structure-of-the-program)
+* [Compiler directives](./compiler-directives)
 
 #### Variables and data types
-* Variables and assignments
 * Language data types
+* Constants
+* Variables and assignments
 * Simple user-defined data types
 * Expressions and operators
 * Type-casting
