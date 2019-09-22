@@ -1,6 +1,7 @@
 ## Reserved words
 The Jay language contains a relatively small set of reserved keywords:
 
+* assert
 * if
 * else
 * case
@@ -73,4 +74,6 @@ The symbols are almost related to operators
 |~        | !!! Seen a couple of times in bitwise operations. Dunno what the hell is that !!!
 |`        | Backtick Declare an entity from an outer scope
 |xx       | !!! Seen a couple of times... Dunno what the hell is that !!!
+|---      | Explicit not initialized value
+|@        | Serialization decorator statement
 
