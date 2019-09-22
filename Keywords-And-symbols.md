@@ -24,6 +24,7 @@ The Jay language contains a relatively small set of reserved keywords:
 * null
 * cast
 * inline
+* Any
 
 ## Symbols 
 The symbols are almost related to operators
