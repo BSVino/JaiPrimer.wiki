@@ -1,5 +1,11 @@
-The documents in this page come from the original BSvino's files. So are obsolete and need heavy rearrangement. 
-ASAP this text will be moved from here.
+The documents in this page come from the original BSVino's files but now are obsolete and need heavy rearrangement. 
+ASAP this text will be updated and moved from here.
+
+---
+### Navigate 
+* [Home](./) 
+* [Back: Brief description](./Brief-description) 
+* [Next: Before starting](./Before-starting)
 
 ---
 
