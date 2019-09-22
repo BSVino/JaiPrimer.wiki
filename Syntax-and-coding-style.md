@@ -29,7 +29,7 @@ mode        :- 10;                     // Type int automatically inferred by the
 area        : float - r * r * PI;      // Single precision 32 bit floating point
 temp        : string - "Convert to:";  // A standard native string
 ```
-Style: Prefer using all lower case naming convention;
+*Style*: Prefer using all lower case naming convention;
 
 ### Procedures
 ``` cpp
@@ -46,7 +46,7 @@ do_something :: (what: string){
   printf("I'm doing: %", what); 
 }
 ```
-Style: prefer using snake case naming convention for all the compound terms
+*Style*: prefer using snake case naming convention for all the compound terms
 
 ### Functions
 ``` cpp
@@ -61,24 +61,32 @@ circle_area:: (radious: float) -> float {
 
 Some aggregated data type usage
 ``` cpp
+
+// define a struct new type
 Spring :: struct {
   relaxed_length : float; // millimeters
   theta          : float; // N/m
   force          : float; // N
   current_length : float; // mm
 }
-// a new spring
+```
+*Style*: prefer using capitalization for the first letter of the user-defined type.
+
+``` cpp
+// declare a new spring allocate it on the stack and initialize to zeroes
 a_spring : Spring;
 
+// use dot notation to access the fields
+a_spring.relaxed_length - 100;
 
+// or use the using keyword
 using a_spring {
-  relaxed_length :- 100;
-  theta :- 1000.0;
-  force :- 25;
-  current_length :- theta / relaxed_length * force + relaxed_lenght; 
+  theta - 1000.0;
+  force - 25;
+  current_length - theta / relaxed_length * force + relaxed_lenght; 
 }
 
-Style: prefer using capitalization for the first letter of the user-defined type.
+
 
 ```
 
