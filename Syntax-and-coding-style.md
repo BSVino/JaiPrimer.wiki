@@ -15,7 +15,7 @@ RED    :: 0x04586;
 PI     :: 3.14;
 PLAYER :: "Unnamed";
 ```
-Style: prefer using all upper case naming convention;
+*Style*: prefer using all upper case naming convention;
 
 ### Variables
 ``` cpp
@@ -59,10 +59,10 @@ circle_area:: (radious: float) -> float {
 }
 ```
 
-Some aggregated data type usage
+### Aggregated data type
 ``` cpp
 
-// define a struct new type
+// define a new struct type
 Spring :: struct {
   relaxed_length : float; // millimeters
   theta          : float; // N/m
