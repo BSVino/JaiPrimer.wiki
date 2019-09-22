@@ -13,6 +13,11 @@ The Jay language contains a relatively small set of reserved keywords:
 * return
 * using
 * continue
+* true
+* false
+* bool
+* int
+* float
 
 ## Symbols 
 The symbols are almost related to operators
@@ -24,6 +29,7 @@ The symbols are almost related to operators
 |:        | Declaration with the type defined explicitly by the programmer
 |::       | Constant declaration and assignment with data type inferred by the compiler
 |:-       | Declaration and assignment with data type inferred by the compiler
+|""       | Static string declaration
 |\-       | Assignment (Depends on the context)
 |\--      | Is equal comparison (Depends on the context)
 |!-       | Not equal comparison (Depends on the context)
