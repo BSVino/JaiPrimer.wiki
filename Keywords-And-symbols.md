@@ -4,6 +4,7 @@ The Jay language contains a relatively small set of reserved keywords:
 * if
 * else
 * struct
+* enum
 * for
 * while
 * break 
@@ -18,6 +19,7 @@ The Jay language contains a relatively small set of reserved keywords:
 * bool
 * int
 * float
+* null
 
 ## Symbols 
 The symbols are almost related to operators
