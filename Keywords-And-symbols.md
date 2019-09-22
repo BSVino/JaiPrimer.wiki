@@ -26,25 +26,25 @@ The symbols are almost related to operators
 |\-        | Assignment (Depends on the context)
 |\--       | Is equal comparison (Depends on the context)
 |!-       | Not equal comparison (Depends on the context)
-|!        | Negation
+|!        | Negation unary operation
 |+        | Addition operator
 |+-       | Addition and assignment operator 
 |\-       | Subtraction operator (Depends on the context)
-|\--      | Subtraction and assignment operator
-|\*        | Multiplication operator
+|\--      | Subtraction and assignment operator (Depend on the context)
+|\*        | Multiplication operator (Depend on the context)
 |\*-       | Multiplication and assignment operator 
 |/        | Floating point division operator
 |/-       | Floating point division and assignment operator 
 |%        | Modulus operator
 |%-        | Modulus operator with assignment
-|!        | Negation unary operator
-|!-       | Bitwise NOT and assignment operator
+|!-       | Bitwise NOT and assignment operator (Depend on the context)
 |&&       | Logic AND operator
 |&        | Bitwise AND operator
 |&-       | Bitwise AND and assignment operator
 |\|\|       | Logic OR operator
 |\|        | Bitwise OR operator
 |\|-      | Bitwise OR and assignment operator
-|{}|      | Scope delimitation
-|[]|      | Array
-|()|      | List of values
+|{ }|      | Scope delimitation
+|[ ]|      | Array
+|( )|      | List of values
+|\*       | Pointer type declaration (Depend on the context)
