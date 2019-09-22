@@ -1,10 +1,9 @@
 ## Acronyms
 - OOP - Object-oriented Design
-- DOD - Data-Oriented Design
-- DDD - Data-Driven Design
+- [DOD](https://en.wikipedia.org/wiki/Data-oriented_design) - Data-Oriented Design
 - TDD - Test-Driven Design
-- RAII - ... 
-- RTTI - Run time type information 
+- [RAII](https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization) - Resource Acquisition Is Initialization
+- [RTTI](https://en.wikipedia.org/wiki/Data-oriented_design) - Run time type information 
 - AOS - Array of structures
 - SOA - Structure of arrays
 
