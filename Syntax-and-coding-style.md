@@ -117,5 +117,5 @@ verbs: [] string (:string: "put","get","post","delete");
 ### Navigate 
 * [Home](./) 
 * [Back: Before starting](./Before-starting) 
-* [Next: Keywords and symbols](./Keywords-and-symbols)
+* [Next: Reserved words](./reserved-words)
 
