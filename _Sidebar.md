@@ -2,9 +2,9 @@
 
 #### [Language basics](./#language-basics)
 * [Syntax and coding Style](./language-basics/#syntax-and-coding-style)
-* [Keywords](./language-basics/#keywords)
-* [Structure of the program](./language-basics/#structure-of-the-program)
-* [Compiler directives](./language-basics/#compiler-directives)
+* [Reserved words](./reserved-words)
+* [Symbols](./symbols)
+* [Compiler directives](./compiler-directives)
 #### [Variables and data types](./#variables-and-data-types)
 * Variables and assignments
 * Language data types
