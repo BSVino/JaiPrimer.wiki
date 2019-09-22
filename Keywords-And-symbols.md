@@ -68,14 +68,16 @@ The symbols are almost related to operators
 |\( \)    | List of values
 |\*       | Pointer type declaration (Depend on the context)
 |<<       | Pointer explicit de-referentiation
-|->       | Function return types
-|#        | Compiler directive statement 
+|->       | Function return type or types
+|#        | Compiler directive statement
+|..       | Range operator
 |:        | Explicit rename of the iterator (Depends on the context)
 |~        | !!! Seen a couple of times in bitwise operations. Dunno what the hell is that !!!
 |`        | Backtick Declare an entity from an outer scope
+|<-       | Access an entity from an outer scope 
 |xx       | !!! Seen a couple of times... Dunno what the hell is that !!!
 |---      | Explicitly not initialized
-|@        | Serialization decorator statement
+|@        | Serialization decorator statement or compiler directive
 |$        | Polymorphic Type declaration in function argument 
 
 ## Compiler directives
