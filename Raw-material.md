@@ -1,5 +1,5 @@
-These documents are under a heavy rearrangement so there is plenty of text that has to be moved and reorganized.
-You can read about it on this page. But in the time this text will be moved from here.
+The documents in this page come from the original BSvino's files. So are obsolete and need heavy rearrangement. 
+ASAP this text will be moved from here.
 
 ---
 
