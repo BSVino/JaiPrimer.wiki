@@ -1,5 +1,8 @@
 ## A tiny taste of the language
 
+At the very first beginning, the Jay language was somewhat similar to C with some funny constructs. Now that is more mature al lot of weird syntax started to appear so as a first impact you can get a bit confused.
+
+
 ### Comments
 ```
 // Simple one line comment
