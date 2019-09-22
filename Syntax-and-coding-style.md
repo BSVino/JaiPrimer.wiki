@@ -98,5 +98,5 @@ using a_spring {
 ### Navigate 
 * [Home](./) 
 * [Back: Before starting](./Before-starting) 
-* [Next: Keywords](./Keywords)
+* [Next: Keywords and symbols](./Keywords-and-symbols)
 
