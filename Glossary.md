@@ -30,26 +30,39 @@ The capability of the software to rewrite itself by the means of the compiler.
 ### Deferred execution
 Execution in stacked reverse order at the end of the current scope.
 
-### Scope
-...
-### Procedure
-...
+### Scope [->](https://en.wikipedia.org/wiki/Scope_(computer_science))
+It is a block of code where the association between names and entities (variables, procedures) is defined. Scopes can be nested in many levels of depth inside the general global scope of the application. The concept is used to identify potential naming collisions. 
+
+### Procedure [->](https://en.wikipedia.org/wiki/Subroutine)
+A reusable block of code that has an entry point, that accepts arguments, performs a task and has an exit point.
+
 ### Function
-...
+A procedure that after the execution returns some values. In Jai a function can return multiple values.
+
+### Pure function
+A function that has no side effects, and performs its task operating only on its arguments, without effecting any other data.
+
 ### Constructor
-The special procedure used for initialization of data structures (classes) and allocation of resources in OOP.
+The special procedure used in OOP languages for initialization of data structures (classes) and allocation of resources (see RAII).
+
 ### Destructor
-A special procedure used for deletion of data structures (classes) and deallocation of resources in OOP.
+A special procedure in OOP languages used for deletion of data structures (classes) and deallocation or release of resources.
+
 ### Inheritance
-Extension of a data structure by the creation of a derived more specialized version in OOP.
+In OOP languages it is the extension of a data structure and its method, by the creation of a derived more specialized version.
+
 ### Composition
-Extension of a data structure by aggregation/sum of different data structures. In functional languages is used to describe the composition of simple functionalities to get more complex algorithms.
+In data management is meant as the extension of a data structure by aggregation/sum of different data structures. In functional languages is used to describe the composition of simple functionalities to get more complex algorithms.
+
 ### Execution context
-A special data structure that is specific of Jai and that holds a reduced version of the global scope with preallocated utility data pools.
+In Jai it is a special data structure that holds a reduced version of the global scope with preallocated utility data pools.
+
 ### Heap [->](https://en.wikibooks.org/wiki/Introduction_to_Programming_Languages/Heap)
 Is the memory that the OS gives to the application to store the dynamically allocated data.
+
 ### Memory pool [->](https://en.wikibooks.org/wiki/C%2B%2B_Programming/Memory_Management_Techniques)
 A contiguous block of memory allocated once and used as a cache or buffer by many other smaller data structures.
+
 ### Allocator [->](https://en.wikibooks.org/wiki/Optimizing_C%2B%2B/Writing_efficient_code/Allocations_and_deallocations#Allocating_many_small_objects)
 A specialized procedure used to allocate memory from a memory pool instead than form the heap. In Jai allocators can be associated with the execution context.
 
