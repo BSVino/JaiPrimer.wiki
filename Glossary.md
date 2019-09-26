@@ -45,9 +45,11 @@ Extension of a data structure by the creation of a derived more specialized vers
 ### Composition
 Extension of a data structure by aggregation/sum of different data structures. In functional languages is used to describe the composition of simple functionalities to get more complex algorithms.
 ### Execution context
-Special data structure specific of Jai that holds a reduced version of the global scope with preallocated utility data pools 
+A special data structure that is specific of Jai and that holds a reduced version of the global scope with preallocated utility data pools.
 ### Memory pool
-A contiguous block of memory allocated once and used as a cache or buffer by many other smaller data fragments.
+A contiguous block of memory allocated once and used as a cache or buffer by many other smaller data structures.
+### Allocator
+A specialized procedure used to allocate memory from a memory pool instead than form the heap. In Jai allocators can be associated with the execution context.
 
 
 
