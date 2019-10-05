@@ -40,7 +40,7 @@ A reusable block of code that has an entry point, that accepts arguments, perfor
 A procedure that after the execution returns some values. In Jai a function can return multiple values.
 
 ### Pure function
-A function that has no side effects, and performs its task operating only on its arguments, without effecting any other data.
+A function that has no side effects, and performs its task operating only on its arguments, without effecting any other data from outer scopes.
 
 ### Constructor
 The special procedure used in OOP languages for initialization of data structures (classes) and allocation of resources (see RAII).
