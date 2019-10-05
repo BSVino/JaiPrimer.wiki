@@ -28,27 +28,26 @@ Instead in Jai, we can leverage a simple concept of iterator and so it is possib
 ``` cpp
 ROW_SIZE :: 10;
 row_cells : [ROW_SIZE] int;
-accum := 0;
 
 // Old stye C
 // Iterate over the array using an index and a range operator
-for i: 0..ROW_SIZE-1 row_cells[i]= ++accum;
+for i: 0..ROW_SIZE-1 row_cells[i]= random_int(1,100);
 
 // Alternative Jai iterator-index way
 // Iterate over the array using the 'it_index' keyword
 // 'it_index' is a zero based number from the first to the last element of the array
-for rows_cells row_cells[it_index] = ++accum;
+for rows_cells row_cells[it_index] = random_int(1,100);
 
 // Preferred Jai iterator native way
 // Iterate over the array using the 'it' keyword
 // Here 'it' means 'row_cells[it_index]'
-for rows_cells it = ++accum;
+for rows_cells it = random_int(1,100);
 
-// Alternative Jai iterator renaimg way
+// Alternative Jai iterator renaming way
 // Iterate over the array using a renamed iterator
-// Here 'row' still means 'row_cells[it_index]'
-for row: rows_cells { 
-  row = ++accum; 
+// Here 'cell'is an alias of 'it' and still means 'row_cells[it_index]'
+for cell: rows_cells { 
+  cell = random_int(1,100);
 }
 
 
