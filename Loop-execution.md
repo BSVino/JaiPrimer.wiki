@@ -5,7 +5,7 @@ The for loops apply to situations where the number of iterations is known before
 
 For loops are used widely to iterate over arrays.
 
-An iteration over arrays semantic, somewhat similar to the 'C' style that uses indexes, it is still possible. 
+An iteration over arrays, somewhat semantically similar to the 'C' style, that uses indexes it is still possible. 
 
 ``` cpp
 
@@ -23,8 +23,8 @@ for i:1..rows_number print_line(rows[i-1]);
 
 ```
 
-Instead in Jai, we can leverage a simple concept of iterator and so it is possible to use the keywords 'it' and 'it_index' to get the items of the arrays.
-This is possible because in Jai the arrays are data structures that not only store the data but also the number of the contained items.
+Instead in Jai, we can leverage a simple concept of iterator and so it is possible to use the keywords 'it' and 'it_index' to get direct access to the items of the arrays.
+
 ``` cpp
 ROW_SIZE :: 10;
 row_cells : [ROW_SIZE] int;
@@ -53,7 +53,7 @@ for row: rows_cells {
 
 
 ```
-
+This is possible because in Jai the arrays are data structures that not only store the data but also the number of the contained items. See the [arrays page](arrays) for further details.
 
 ## While loops
 The while loops apply to situations where the number o iterations depend on external conditions 
