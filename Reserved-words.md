@@ -1,5 +1,7 @@
 The Jay language contains a relatively small set of reserved keywords:
 
+Word | Brief description
+---|---
 * Any | any type
 * assert | stop execution upon the defined condition
 * bool | primitive logic type
