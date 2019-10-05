@@ -4,7 +4,9 @@ The content of these documents is meant to be updated by the [contributors](./co
 
 Especially if enough people "will bother him enough" (cit.). 
 
-These documents follow the same principle idea behind Jai: "experiment and try to get the things done quick-and-dirty". So there will be many drafted and missing parts, full of errors. Since this is a wiki instead than ranting, pulling requests, forking or branching, if you are interested please contribute!
+These documents are intended as a base to help contributors to write some IDE-editors plugins. These will be mandatory to help the coders that will use the language because using the Emacs editor as the author does look extremely painful. Especially if compared to the aids that help productivity available using eg. C# with Visual Studio, or Typescript and Vs Code or Python and PyCharm.
+
+These documents follow the same principle idea behind Jai: "experiment and try to get the things done quick-and-dirty". So there will be many drafted and missing parts, full of errors. Since this is a wiki instead of ranting, pulling requests, forking or branching, if you are interested please contribute!
 
 ---
 ### Navigate 
