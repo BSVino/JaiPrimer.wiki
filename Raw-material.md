@@ -13,50 +13,6 @@ ASAP this text will be updated and moved from here.
 Jai Language Features
 =====================
 
-Types and Declarations
-----------------------
-
-All of this is probably backward from what you’re used to, but the learning curve is shallow and you get used to it quickly. Function declarations look like this:
-
-```cpp
-// A function that accepts 3 floats as parameters and returns a float value.
-sum :: (x: float, y: float, z: float) -> float {
-    return x + y + z;
-}
-
-print("Sum: %\n", sum(1, 2, 3));
-```
-
-and structure declarations like this:
-
-```cpp
-Vector3 :: struct {
-    x: float;
-    y: float;
-    z: float;
-}
-```
-
-Arrays can be created like this:
-
-```cpp
-a: [50] int; // An array of 50 integers
-b: [..] int; // A dynamic array of integers
-```
-
-Arrays do not automatically cast to pointers as in C. Rather, they are “wide pointers” that contain array size information. Functions can take array types and query for the size of the array.
-
-```cpp
-print_int_array :: (a: [] int) {
-    n := a.count;
-    for i : 0..n-1 {
-        print("array[%] = %\n", i, a[i]);
-    }
-}
-```
-
-Retaining the array size information can help developers avoid the pattern of passing array lengths as additional parameters and assist in automatic bounds checking (see _Walter Bright – C’s Biggest Mistake_).
-
 Arbitrary Compile-Time Code Execution
 -------------------------------------
 
