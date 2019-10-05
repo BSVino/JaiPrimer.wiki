@@ -16,30 +16,6 @@ Jai Language Features
 Types and Declarations
 ----------------------
 
-The syntax `name: type = value;` specifies that a variable named `name` is of the type `type` and is to receive the value `value`. It was proposed by [Sean Barrett](https://twitter.com/nothings). Some examples:
-
-```jai
-counter: int = 0;
-name: string = "Jon";
-average: float = 0.5 * (x+y);
-```
-
-If the type is omitted then the compiler infers it based on the value:
-
-```cpp
-counter := 0;           // an int
-name := "Jon";          // a string
-average := 0.5 * (x+y); // a float
-```
-
-If the value is omitted then you have a declaration without an initialization.
-
-```cpp
-counter: int;
-name: string;
-average: float;
-```
-
 All of this is probably backward from what you’re used to, but the learning curve is shallow and you get used to it quickly. Function declarations look like this:
 
 ```cpp
