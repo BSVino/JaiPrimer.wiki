@@ -1,29 +1,29 @@
 The Jay language contains a relatively small set of reserved keywords:
 
+* Any
 * assert
-* if
-* else
-* case
-* struct
-* enum
-* for
-* while
+* bool
 * break
+* cast
 * continue
+* case
+* defer
+* else
+* enum
+* false
+* float
+* for
+* if
+* inline
+* int
 * it
 * it_index
-* defer
-* return
-* using
-* true
-* false
-* bool
-* int
-* float
 * null
-* cast
-* inline
-* Any
+* return
+* struct
+* true
+* using
+* while
 
 ---
 ### Navigate 
