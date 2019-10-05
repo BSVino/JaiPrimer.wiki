@@ -15,34 +15,30 @@
 * [Symbols](./symbols)
 * [Compiler directives](./compiler-directives)
 
-#### Variables and data types
-* Language data types
+#### Types, constants, variables
+* Native types
 * Constants
 * Variables and assignments
-* Simple user-defined data types
 * Expressions and operators
 * Type-casting
+* Simple user-defined types
+* Aggregated data types
+* Collections data types
 * Pointers
-*
 
-#### Statements
+#### Flow control
 * [Conditional execution](./conditional-execution)
 * [Loop execution](./loop-execution)
 
-#### Procedures and functions
+#### Subroutines
 * Declarations
+* Procedures / Functions
 * Arguments / Parameters
 * Return values
 * Overloading / Polymorhism
-* Advanced features
 * Lambdas
+* Advanced features
 * 
-
-#### Aggregated data types
-* Arrays
-* Strings
-* Composition of Structs
-*
 
 #### Advanced features
 * Templates / Generics
