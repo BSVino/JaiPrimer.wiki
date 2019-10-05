@@ -10,28 +10,40 @@ At the very first beginning, the Jay language was somewhat similar to C with som
 /* A strange /* nested */ comment */ 
 ```
 ### Constants
-``` cpp
+```jai
 RED    :: 0x04586;
 PI     :: 3.14;
 PLAYER :: "Unnamed";
 ```
 *Style*: prefer using all upper case naming convention;
 
+
 ### Variables
+
+The syntax `name: type = value;` specifies that a variable named `name` is of the type `type` will be assigned the value `value`. It was proposed by [Sean Barrett](https://twitter.com/nothings).
+
+If the `type` is omitted it will be automatically inferred by the compiler.
+
+Some examples:
 ``` cpp
 
-// Unassigned declarations will be initialized to default values unless specified
+// Unassigned declarations will be initialized to default values (zeroes) unless specified
 counter     : int;    // Signed 32 bit integer
 key         : s64;    // Signed 64 bit integer
 flags       : u8;     // Unsigned 8 bit integer
 
-// Declarations and assignements
+// Declarations and assignments
+counter     : int = 0;                 // Simple signed 32 bits integer with assignment
 mode        := 10;                     // Type int automatically inferred by the compiler
 area        : float = r * r * PI;      // Single precision 32 bit floating point
-temp        : string = "Convert to:";  // A standard native string
+average     := 0.5 * (x+y);            // Another float automatically inferred by the compiler
+message     : string = "Hello ";       // A standard native unicode 16 bit char string
+name        := "Sailor";               // Type string automatically inferred by the compiler
 
 // Multiple declarations
-v1,v2: Vector3 = ---;                  // Declare 2 vectors both assigned to uninitialized values 
+r1, r2: Quaternion = q(1, 0, 0, 0);    // Declare two quaternions initialized with a default value
+v1, v2: Vector3 = ---;                 // Declare two 3D vectors both assigned to uninitialized values
+
 ```
 *Style*: Prefer using all lower case naming convention;
 
