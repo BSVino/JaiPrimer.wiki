@@ -61,11 +61,12 @@ This is only a quick reference. There are many subtle nuances related to many sy
 
 |Symbol   | Description |
 |---      | --- |
-|!=       | Bitwise NOT and assignment operator 1) |
 |&        | Bitwise AND operator |
 |&=       | Bitwise AND and assignment operator |
 |\|       | Bitwise OR operator |
 |\|=      | Bitwise OR and assignment operator |
+|~        | Bitwise Complement operator |
+|~=       | Bitwise Complement and assignment operator |
 
 
 ## Arrays:
@@ -100,7 +101,6 @@ This is only a quick reference. There are many subtle nuances related to many sy
 |---      | --- |
 |->       | Function return type or types |
 |:        | Explicit rename of the iterator 1) |
-|~        | !!! Seen a couple of times in bitwise operations. Dunno what the hell is that !!! |
 |`        | Backtick Declare an entity from an outer scope |
 |<-       | Access an entity from an outer scope  |
 |xx       | !!! Seen a couple of times... Dunno what the hell is that !! |
