@@ -13,8 +13,7 @@
 * Pointers
 #### Statements
 * [Conditional execution](./conditional-execution)
-* For
-* While
+* [Loop execution](./loop-execution)
 *
 #### Procedures and functions
 * Declarations
