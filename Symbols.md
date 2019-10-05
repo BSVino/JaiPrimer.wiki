@@ -1,6 +1,6 @@
 ### Acknowledgments
 This is only a quick reference. There are many subtle nuances related to many symbols.
-.) Some symbols are used multiple times with different meanings in several different contexts.
+1) Some symbols are used multiple times with different meanings in several different contexts.
 
 
 Punctuation:
