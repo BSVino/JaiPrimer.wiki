@@ -3,6 +3,7 @@ This is only a quick reference. There are many subtle nuances related to many sy
 .) Some symbols are used multiple times with different meanings in several different contexts.
 
 Punctuation:
+
 |Symbol   | Description |
 |---      | --- |
 |;        | End of statement |
