@@ -12,7 +12,7 @@
 * Type-casting
 * Pointers
 #### Statements
-* [Conditional execution](./conditional_execution)
+* [Conditional execution](./conditional-execution)
 * For
 * While
 *
