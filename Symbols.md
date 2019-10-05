@@ -3,7 +3,7 @@ This is only a quick reference. There are many subtle nuances related to many sy
 1) Some symbols are used multiple times with different meanings in several different contexts.
 
 
-Punctuation:
+## Punctuation:
 
 |Symbol   | Description |
 |---      | --- |
@@ -14,7 +14,7 @@ Punctuation:
 |\( \)    | List of arguments or values |
 
 
-Declaration/Allocation and Assignment:
+## Declaration/Allocation and Assignment:
 
 |Symbol   | Description |
 |---      | --- |
@@ -25,7 +25,7 @@ Declaration/Allocation and Assignment:
 |""       | Static string declaration |
 
 
-Boolean/Logic/Comparison operators:
+## Boolean/Logic/Comparison operators:
 
 |Symbol   | Description |
 |---      | --- |
@@ -39,7 +39,7 @@ Boolean/Logic/Comparison operators:
 |<        | Lesser operator |
 |<=       | Lesser or equal operator |
 
-Arithmetic operators:
+## Arithmetic operators:
 
 |Symbol   | Description |
 |---      | --- |
@@ -54,7 +54,7 @@ Arithmetic operators:
 |%        | Modulus operator |
 |%=       | Modulus operator and assignment operator |
 
-Bitwise operators:
+## Bitwise operators:
 
 |Symbol   | Description |
 |---      | --- |
@@ -65,7 +65,7 @@ Bitwise operators:
 |\|=      | Bitwise OR and assignment operator |
 
 
-Arrays:
+## Arrays:
 
 |Symbol   | Description |
 |---      | --- |
@@ -74,7 +74,7 @@ Arrays:
 |..       | Range operator |
 
 
-Memory operations:
+## Memory operations:
 
 |Symbol   | Description |
 |---      | --- |
@@ -82,7 +82,7 @@ Memory operations:
 |<<       | Pointer explicit de-referentiation |
 
 
-Compiler:
+## Compiler:
 
 |Symbol   | Description |
 |---      | --- |
@@ -91,7 +91,7 @@ Compiler:
 |$        | Polymorphic Type declaration usually in function argument |
 
 
-Misc/uncategorized:
+## Misc/uncategorized:
 
 |Symbol   | Description |
 |---      | --- |
