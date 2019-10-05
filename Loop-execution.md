@@ -1,7 +1,7 @@
 In Jai loops are one of the most powerful features, they are both powerful and concise.
 
 ## For loops
-The for loops apply to situations where the number of iterations is known before the execution.
+The for loops apply to situations where the number of iterations is known before the execution. So for most cases.
 
 For loops are used widely to iterate over arrays.
 
@@ -54,6 +54,27 @@ for cell: rows_cells {
 
 ```
 This is possible because in Jai the arrays are data structures that not only store the data but also the number of the contained items. See the [arrays page](arrays) for further details.
+
+### For break / continue
+It is possible to interrupt completely an iteration using the `break` keyword.
+``` cpp
+for entities {
+  if need_update(it) break;
+  else {
+    ...
+  }
+}
+```
+
+Instead, it is possible to skip an iteration using the `continue` keyword.
+``` cpp
+for entities {
+  if it.updated continue;
+  else {
+    ...
+  }
+}
+```
 
 ## While loops
 The while loops apply to situations where the number o iterations depend on external conditions 
