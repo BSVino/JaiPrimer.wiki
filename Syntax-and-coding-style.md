@@ -23,11 +23,15 @@ PLAYER :: "Unnamed";
 // Unassigned declarations will be initialized to default values unless specified
 counter     : int;    // Signed 32 bit integer
 key         : s64;    // Signed 64 bit integer
-flags       : u8;     // Unsigned 8 bit integer 
+flags       : u8;     // Unsigned 8 bit integer
+
 // Declarations and assignements
 mode        := 10;                     // Type int automatically inferred by the compiler
 area        : float = r * r * PI;      // Single precision 32 bit floating point
 temp        : string = "Convert to:";  // A standard native string
+
+// Multiple declarations
+v1,v2: Vector3 = ---;                  // Declare 2 vectors both assigned to uninitialized values 
 ```
 *Style*: Prefer using all lower case naming convention;
 
@@ -60,10 +64,20 @@ square :: (val: float) -> float {
   return val * val;
 }
 
-// Define a function with multiple results
+// Define a function with multiple unnamed results
 circle_area:: (radious: float) -> float, bool {
   return square(radious) * PI, radious > 0 ;
 }
+
+// Define a function with multiple named results
+complex_calc:: (a: float, b: float) -> (r1: float, r2: bool) {
+  r1 := 0.0;
+  r2 := true;
+  ...
+  
+  return r1, r2;
+}
+
 ```
 
 ### Aggregated data type
