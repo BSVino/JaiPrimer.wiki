@@ -10,6 +10,7 @@ Punctuation:
 |,        | List element separator
 |\{ \}    | Scope delimitation
 |\( \)    | List of arguments or values
+|---      | ---
 
 Declaration/Allocation and Assignment:
 |Symbol   | Description
@@ -19,6 +20,7 @@ Declaration/Allocation and Assignment:
 |:=       | Declaration and assignment with data type inferred by the compiler
 |::       | Constant declaration and assignment with data type inferred by the compiler
 |""       | Static string declaration
+|---      | ---
 
 Boolean/Logic/Comparison operators:
 |Symbol   | Description
