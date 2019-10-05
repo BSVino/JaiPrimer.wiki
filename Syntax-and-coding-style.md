@@ -138,6 +138,18 @@ defer coefficients;
 verbs: [] string (:string: "put","get","post","delete");
 
 ```
+Arrays do not automatically cast to memory pointers as in C. Rather, they are special data structures that contain array size information. Functions can take array types and query for the size of the array.
+
+```cpp
+print_int_array :: (a: [] int) {
+    n := a.count;
+    for i : 0..n-1 {
+        print("array[%] = %\n", i, a[i]);
+    }
+}
+```
+
+Retaining the array size information can help developers avoid the pattern of passing array lengths as additional parameters (see [C2x proposal](https://en.wikipedia.org/wiki/C2x)) and assist in automatic bounds checking (see [C’s Biggest Mistake](https://digitalmars.com/articles/b44.html)).
 
 ---
 ### Navigate 
