@@ -4,14 +4,14 @@
 * [Reserved words](./reserved-words)
 * [Symbols](./symbols)
 * [Compiler directives](./compiler-directives)
-#### [Variables and data types](./#variables-and-data-types)
+#### Types, constants and variables
 * Variables and assignments
 * Language data types
 * Simple user-defined data types
 * Expressions and operators
 * Type-casting
 * Pointers
-#### Statements
+#### Flow control
 * [Conditional execution](./conditional-execution)
 * [Loop execution](./loop-execution)
 *
