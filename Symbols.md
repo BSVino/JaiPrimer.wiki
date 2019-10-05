@@ -21,7 +21,10 @@ This is only a quick reference. There are many subtle nuances related to many sy
 |:        | Declaration of a variable with the type defined explicitly by the programmer 1) |
 |\=       | Assignment operator 1) |
 |:=       | Declaration and assignment with data type inferred by the compiler |
-|::       | Constant declaration and assignment with data type inferred by the compiler |
+|::       | Constant declaration and assignment of a: 
+|         |  1) value with data type inferred by the compiler 
+|         |  2) procedure/function 
+|         |  3) struct/enum/... |
 |""       | Static string declaration |
 
 
