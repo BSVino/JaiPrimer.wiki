@@ -1,6 +1,6 @@
 In Jai loops are one of the most powerful features, they are both powerful and concise.
 
-## For loops
+## For Statement
 The for loops apply to situations where the number of iterations is known before the execution. So for most cases.
 
 For loops are used widely to iterate over arrays.
@@ -76,7 +76,7 @@ for entities {
 }
 ```
 
-## While loops
+## While Statement
 The while loops apply to situations where the number o iterations depend on external conditions 
 
 ``` cpp
