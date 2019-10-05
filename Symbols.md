@@ -1,56 +1,92 @@
-The symbols are almost related to operators
+### Acknowledgments
+This is only a quick reference. There are many subtle nuances related to many symbols.
+**) Some symbols are used multiple times with different meanings in several different contexts.
 
+Punctuation:
 |Symbol   | Description
 |---      | ---
 |;        | End of statement
-|.        | Navigation to contained data fragment
+|.        | Navigation to contained sub item or data fragment
 |,        | List element separator
-|:        | Declaration with the type defined explicitly by the programmer (Depends on the context)
-|::       | Constant declaration and assignment with data type inferred by the compiler
+|\{ \}    | Scope delimitation
+|\( \)    | List of arguments or values
+
+Declaration/Allocation and Assignment:
+|Symbol   | Description
+|---      | ---
+|:        | Declaration of a variable with the type defined explicitly by the programmer **
+|\=       | Assignment operator **
 |:=       | Declaration and assignment with data type inferred by the compiler
+|::       | Constant declaration and assignment with data type inferred by the compiler
 |""       | Static string declaration
-|\=       | Assignment (Depends on the context)
-|\==      | Is equal comparison (Depends on the context)
-|!=       | Not equal comparison (Depends on the context)
-|!        | Negation unary operation
+
+Boolean/Logic/Comparison operators:
+|Symbol   | Description
+|---      | ---
+|\==      | Is equal comparison **
+|!=       | Is Not equal comparison **
+|!        | Logic NOT operator
+|&&       | Logic AND operator
+|\|\|     | Logic OR operator
+|>        | Greater operator
+|>=       | Greater or equal operator
+|<        | Lesser operator
+|<=       | Lesser or equal operator
+
+Arithmetic operators:
+|Symbol   | Description
+|---      | ---
 |+        | Addition operator
 |+=       | Addition and assignment operator 
-|\-       | Subtraction operator (Depends on the context)
-|\-=      | Subtraction and assignment operator (Depend on the context)
-|\*       | Multiplication operator (Depend on the context)
+|\-       | Subtraction operator **
+|\-=      | Subtraction and assignment operator **
+|\*       | Multiplication operator **
 |\*=      | Multiplication and assignment operator 
 |/        | Floating point division operator
 |/=       | Floating point division and assignment operator 
 |%        | Modulus operator
 |%=       | Modulus operator and assignment operator
-|!=       | Bitwise NOT and assignment operator (Depend on the context)
-|>        | Greater operator
-|>=       | Greater or equal operator
-|<        | Lesser operator
-|<=       | Lesser or equal operator
-|&&       | Logic AND operator
+
+Bitwise operators:
+|Symbol   | Description
+|---      | ---
+|!=       | Bitwise NOT and assignment operator **
 |&        | Bitwise AND operator
 |&=       | Bitwise AND and assignment operator
-|\|\|     | Logic OR operator
 |\|       | Bitwise OR operator
 |\|=      | Bitwise OR and assignment operator
-|\{ \}    | Scope delimitation
+
+Arrays
+|Symbol   | Description
+|---      | ---
 |\[ \]    | Array
 |\[..\]   | Variable length array
-|\( \)    | List of values
-|\*       | Pointer type declaration (Depend on the context)
-|<<       | Pointer explicit de-referentiation
-|->       | Function return type or types
-|#        | Compiler directive statement
 |..       | Range operator
-|:        | Explicit rename of the iterator (Depends on the context)
+
+Memory operations
+|Symbol   | Description
+|---      | ---
+|\*       | Pointer type declaration **
+|<<       | Pointer explicit de-referentiation
+
+Compiler
+|Symbol   | Description
+|---      | ---
+|#        | Compiler directive statement
+|@        | Serialization decorator statement or compiler directive
+|$        | Polymorphic Type declaration usually in function argument
+
+Misc/uncategorized
+|Symbol   | Description
+|---      | ---
+|->       | Function return type or types
+|:        | Explicit rename of the iterator **
 |~        | !!! Seen a couple of times in bitwise operations. Dunno what the hell is that !!!
 |`        | Backtick Declare an entity from an outer scope
 |<-       | Access an entity from an outer scope 
 |xx       | !!! Seen a couple of times... Dunno what the hell is that !!!
 |---      | Explicitly not initialized
-|@        | Serialization decorator statement or compiler directive
-|$        | Polymorphic Type declaration in function argument 
+
 
 ---
 ### Navigate 
