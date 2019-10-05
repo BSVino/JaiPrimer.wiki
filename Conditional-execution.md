@@ -39,7 +39,7 @@ if monster.is_hit {
 ## Switch statement
 ``` cpp
 // In Jai is not available a specific reserved word for conditional branching execution, 
-// but it is still possible to use the if statement in the followin terse way.
+// but it is still possible to use the if statement in the following terse way.
 
 if player.last_event {
   case Player_event.POWERUP_LVL1 play_sound(sound_atlas[Sounds.POWERUP_1]); 
