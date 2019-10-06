@@ -9,6 +9,9 @@ Any function can run at compile time using special compiler directives (eg. `#ru
 ### Out of order compilation
 All declarations can be made in any order, the compiler figures out the missing dependencies without the need of header files, even if portions of the code will be available after further cycles of metaprogramming generation.
 
+### Compilation speed
+The compiler target throughput is 1,000,000 raw lines per second. This feature alone will reduce considerably the overall amount of time spent in developing the code, with several other benefits.
+
 ### Meaningful and contextualized error messages
 The compiler gives contextualized, clear, concise and accurate error messages and also hints and possibly suggestions, to help the programmer to fix the syntax errors easily.
 
