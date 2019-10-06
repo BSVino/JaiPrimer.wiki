@@ -12,14 +12,10 @@ Having deadlines and a list of todos that shrink slowly is stressful and painful
 Moreover, friction limits the coder in terms of the exploration of alternatives and new ideas because of their time cost, reducing effectiveness, performance, and security of the code. 
 
 In the end, friction not only reduces enthusiasm, and freedom of the coding teams, but also heavily the quality of life of the programmers so their productivity.
-All of these are very big problems for the software industry. Imagine if it would be possible to gain only  20% in friction reduction, this could lead to an enormous amount of overall improvement and cost reduction.
+All of these are very big problems for the software industry. Imagine if it would be possible to gain only  20% in friction reduction, this could lead to an enormous amount of overall improvement. And this possibility alone justifies the idea of the creation of a new language.
 
-Modern C++ is cumbersome
-At some point after programming for many years, the line between “exciting programming adventure” and “please not another code refactoring” can start to disappear. Having to update the function declaration in the header when you change its signature gets old fast. When C was originally written in 1973, there was a good reason for all that header stuff, but today there isn’t.
 
-Quality of life improvements afforded by the language can have quantifiable benefits to the productivity of the programmer using the language. (If you aren’t convinced of that, try programming anything in [Brainfuck](http://en.wikipedia.org/wiki/Brainfuck).) Compiling should be fast if not instantaneous, refactoring code should require a minimum of changes, and error messages should be helpful and pleasant. The belief is that an improvement of the tools that programmers use can produce more than a 20% increase in productivity, and this was a primary motivation in creating a new language.
-
-**MACHINES THAT FILL MEMORY**
+## Machines that fill the memory
 
 The original designer said that "video games are machines that fill memory". The majority of the time, game programmers are thinking about how to fill memory with huge reams of data in ways that allow the data to be efficiently accessed and processed. Hundreds of megabytes of memory must be moved from the hard disk into main memory, and from there into the video card or the processor cache to be processed and returned back to main memory. Because video game players don’t like to wait, all this must be done as fast as is allowable by laws of our universe. The primary purpose of a programming language is to allow the specification of algorithms to manage data. Language features like garbage collection and templated data streams and dynamic string classes may help the programmer write code faster, but they don’t help the programmer write faster code.
 
