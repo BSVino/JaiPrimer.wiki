@@ -3,7 +3,7 @@
 
 ## Friction in modern OOP C++
 
-Modern C++ arose as the "de facto" standard for many of the most complex software like videogames. But it not the best possible choice as it is cumbersome, heavy and overcomplicated. It is a "big agenda" language that evolved in many years stratifying decisions taken to mitigate problems that game developers don't have (cit.). Using this language for big complex tasks becomes rapidly a stressful and tedious activity. The coders have to express themselves in terms forced by the language and so even simple tasks become boring error-prone activities that give poor performance products.
+Modern C++ has arisen as the "de facto" standard for many of the most complex software like videogames. But it not the best possible choice as it is cumbersome, heavy and overcomplicated. It is a "big agenda" language that evolved in many years stratifying decisions taken to mitigate problems that game developers don't have (cit.). Using this language for big complex tasks becomes rapidly a stressful and tedious activity. The coders have to express themselves in terms forced by the language and so even simple tasks become boring error-prone activities that may lead to poor performance products.
 
 The tools involved in modern C++ programming has a tremendous lack of effectiveness: compilers sometimes give obscure messages, compilation time on serious programs becomes rapidly an issue, debugging can be very hard on complex problems, build process involves several connected tools, etc..  
 
@@ -15,12 +15,15 @@ In the end, friction not only reduces enthusiasm, and freedom of the coding team
 
 Writing software is an activity that involves creativity. To be productive the programmers need to stay motivated and focused for large periods of time. They have to load the software and make it run in their brain entering in [the zone](https://en.wikipedia.org/wiki/Flow_(psychology)) where all the magic happens. Fred Books stated a famous phrase [cit.](https://en.wikiquote.org/wiki/Fred_Brooks) that sais that no matter what kind of tools the programmer uses, about 70% of software development happens in the mind, thanks to the correct way of thinking about the problems. Friction keeps programmers away from this mental state.  
 
-All of these are very big problems for the software industry. Imagine if it would be possible to gain only  20% or even 10% in friction reduction, this could lead to an enormous amount of overall improvement. And this possibility alone justifies the idea of the creation of a new language.
+All of these are very big problems for the software industry. Imagine if it would be possible to gain only  20% or even 10% in friction reduction, this could lead to an enormous amount of overall improvement. And this possibility alone justifies the idea of the creation of a new language even if this won't pretend to be the magic [siver bullet](http://worrydream.com/refs/Brooks-NoSilverBullet.pdf) that will solve all the problems.
 
 
-## Machines that fill the memory
+## Data-oriented programming
 
-The original designer said that "video games are machines that fill memory". The majority of the time, game programmers are thinking about how to fill memory with huge reams of data in ways that allow the data to be efficiently accessed and processed. Hundreds of megabytes of memory must be moved from the hard disk into the main memory, and from there into the video card or the processor cache to be processed and returned to the main memory. Because video game players don’t like to wait, all this must be done as fast as is allowable by laws of our universe. The primary purpose of a programming language is to allow the specification of algorithms to manage data. Language features like garbage collection and templated data streams and dynamic string classes may help the programmer write code faster, but they don’t help the programmer write faster code.
+The author of the language stated that "video games are machines that fill memory". Most of the time, coders are thinking about how to fill memory with huge reams of data in ways that allow the data to be efficiently accessed and processed. Hundreds of megabytes of memory must be moved from the hard disk into the main memory, and from there into the video card or the processor cache to be processed and returned to the main memory. 
+Because of the nature of video games, where often user experience is driven by the quality of visuals and time reaction, all this must be done as fast as is allowable by the available hardware. 
+This kind of problem goes beyond the capabilities of many modern programming languages, which may allow the programmers to write code faster but will prevent them from writing fast code. And even C++ that should produce really fast machine code fails if it is not used properly.
+Almost all modern languages are designed to allow average experienced programmers to produce safe effective code in a reasonable amount of time. But most of them prevent experienced senior programmers to deal directly and easily with the lower levels of the machine code to squeeze out all the available elaboration power from the CPU and the GPU.  
 
 **DESIGN FOR GOOD PROGRAMMERS**
 
