@@ -9,9 +9,9 @@ The tools involved in modern C++ programming has a tremendous lack of effectiven
 
 All of these problems can be expressed in terms of friction: the difficulty to get a constant fluid flow of improvement in the code till the scheduled release. 
 Having deadlines and a list of todos that shrink slowly is stressful and painful.
-Moreover, friction limits the coder in terms of the exploration of alternatives and new ideas because of their time cost, reducing effectiveness, performance, and security of the code. 
+Moreover, friction limits the coder in terms of the exploration of alternatives and new ideas because of their time cost. This reduces the effectiveness, performance, and security of the code. 
 
-In the end, friction not only reduces enthusiasm, and freedom of the coding teams, but also heavily the quality of life of the programmers so their productivity.
+In the end, friction not only reduces enthusiasm, and freedom of the coding teams but also heavily reduces the quality of life of the programmers so their productivity. Literally swipes away the joy from the creation process and make the programmers feel like living a miserable life (cit.). 
 All of these are very big problems for the software industry. Imagine if it would be possible to gain only  20% in friction reduction, this could lead to an enormous amount of overall improvement. And this possibility alone justifies the idea of the creation of a new language.
 
 
@@ -34,7 +34,13 @@ Jai is a language designed for good programmers, not against bad programmers. La
 
 **PERFORMANCE AND DATA-ORIENTED PROGRAMMING**
 
-If as a programmer you care about user experience (which you should), then you should care about the performance of your program. You should reason about your code’s behavior on the range of machines that you’re shipping on, and design your data and control structures to use that hardware’s capability most efficiently. (Here I’m describing [Mike Acton’s “Data-Oriented Design” methodology](https://www.youtube.com/watch?v=rX0ItVEVjHc).) Programmers who care about the performance of their software on their target hardware are inhibited by programming languages that sit between them and the hardware. Mechanisms like virtual machines and automatic memory management interfere with the programmer’s ability to reason about the program’s performance on the target hardware. Abstractions like RAII, constructors and destructors, polymorphism, and exceptions were invented with the intention of solving problems that game programmers don’t have, and with the result of interfering with the solutions to problems that game programmers do have. Jai jettisons these abstractions so that programmers can think more about their actual problems—the data and their algorithms.
+If as a programmer you care about user experience (which you should), then you should care about the performance of your program. You should reason about your code’s behavior on the range of machines that you’re shipping on, and design your data and control structures to use that hardware’s capability most efficiently. (Here I’m describing [Mike Acton’s “Data-Oriented Design” methodology](https://www.youtube.com/watch?v=rX0ItVEVjHc).) Programmers who care about the performance of their software on their target hardware are inhibited by programming languages that sit between them and the hardware.
+
+In the years the academic culture about software development has moved away from the real Information Technology concerns: information so the data.
+The attention was driven toward code, algorithms, and patterns instead than on the matter of fact of the problems: how to transform data effectively, so what software should be all about of. 
+This is nothing new, instead was really clear years ago. [Fred Books]() stated a famous phrase [cit.]() resembled in this brief [intervention](https://youtu.be/rX0ItVEVjHc?t=4543).
+
+ Mechanisms like virtual machines and automatic memory management interfere with the programmer’s ability to reason about the program’s performance on the target hardware. Abstractions like RAII, constructors and destructors, polymorphism, and exceptions were invented with the intention of solving problems that game programmers don’t have, and with the result of interfering with the solutions to problems that game programmers do have. Jai jettisons these abstractions so that programmers can think more about their actual problems—the data and their algorithms.
 
 ---
 ### Navigate 
