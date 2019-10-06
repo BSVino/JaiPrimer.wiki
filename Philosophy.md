@@ -1,8 +1,20 @@
 
 # Behind and Beyond Jay
 
-**THE JOY OF PROGRAMMING**
+## Friction in modern OOP C++
 
+Modern C++ is the "de facto" standard for many of the most complex software like videogames. But it is cumbersome, heavy and overcomplicated. It is a "big agenda" language that evolved in many years stratifying decisions taken to mitigate problems that game developers don't have (cit.). Using this language for big complex tasks becomes rapidly a stressful and tedious activity. The coders have to express themselves in terms forced by the language and so even simple tasks become boring error-prone activities.
+
+The tools involved in modern C++ programming has a tremendous lack of effectiveness: compilers sometimes give obscure messages, compilation time on serious programs becomes rapidly an issue, debugging can be very hard on complex problems, build process involves several connected tools, etc..  
+
+All of these problems can be expressed in terms of friction: the difficulty to get a constant fluid flow of improvement in the code till the scheduled release. 
+Having deadlines and a list of todos that shrink slowly is stressful and painful.
+Moreover, friction limits the coder in terms of the exploration of alternatives and new ideas because of their time cost, reducing effectiveness, performance, and security of the code. 
+
+In the end, friction not only reduces enthusiasm, and freedom of the coding teams, but also heavily the quality of life of the programmers so their productivity.
+All of these are very big problems for the software industry. Imagine if it would be possible to gain only  20% in friction reduction, this could lead to an enormous amount of overall improvement and cost reduction.
+
+Modern C++ is cumbersome
 At some point after programming for many years, the line between “exciting programming adventure” and “please not another code refactoring” can start to disappear. Having to update the function declaration in the header when you change its signature gets old fast. When C was originally written in 1973, there was a good reason for all that header stuff, but today there isn’t.
 
 Quality of life improvements afforded by the language can have quantifiable benefits to the productivity of the programmer using the language. (If you aren’t convinced of that, try programming anything in [Brainfuck](http://en.wikipedia.org/wiki/Brainfuck).) Compiling should be fast if not instantaneous, refactoring code should require a minimum of changes, and error messages should be helpful and pleasant. The belief is that an improvement of the tools that programmers use can produce more than a 20% increase in productivity, and this was a primary motivation in creating a new language.
