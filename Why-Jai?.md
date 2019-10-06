@@ -1,11 +1,14 @@
 # Why Yes?
-Its time for braves to engage an ambitious endevour (cit.), if it will endure only a 10% improvement in the quality of life of the author, this will be worthwhile alone. 
+Its time for the braves to engage an ambitious endeavor (cit.), if it will produce only a 10% improvement in the quality of life of the author, this will be worthwhile alone. 
 
 # Why No?
 
 ## ADOPTION
 
-A compelling argument for not writing an entirely new language for games is that the momentum and volume of C and C++ code in current game engines are too high, and switching to a new language is too much work for the amount of benefit. Blow argues that engines periodically rewrite their codebase anyway, and since Jai and C are so closely related, C code and Jai code can live side by side while the rewrites that would normally happen anyway take place. Since C and Jai interoperate seamlessly, Jai code can be built on top of existing C libraries. In fact, Blow uses the C interfaces to the OpenGL and [stb_image](https://github.com/nothings/stb/blob/master/stb_image.h) libraries for his Jai test code. So, replacing C and C++ can be done with no added cost to development. Meanwhile, the benefits of replacing C with a language that has all of C’s benefits but fewer drawbacks mean that programmers will be happier, and thus more productive.
+A compelling argument for not writing an entirely new language for games is that the momentum and volume of C and C++ code in current game engines are too high, and the OOP mainstream culture is too radicated. 
+The author argues that engines periodically rewrite their codebase anyway, and since Jai and C produce interoperative machine code they can live side by side while the rewrites that would normally happen anyway take place. 
+
+In fact, Jai uses C Obj code to use some external libraries like OpenGL and [stb_image](https://github.com/nothings/stb/blob/master/stb_image.h). So, replacing C and C++ can be done with no added cost to development. Meanwhile, the benefits of using Jai could make programmers be more productive.
 
 
 ## USE C++/RUST/GO/D/SWIFT/HASKELL/LISP/ETC?**
