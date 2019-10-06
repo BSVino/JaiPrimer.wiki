@@ -1,5 +1,5 @@
 
-# Behind and Beyond Jay
+# Behind and Beyond Jai
 
 ## Friction in modern OOP C++
 
