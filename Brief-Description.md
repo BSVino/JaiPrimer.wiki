@@ -1,4 +1,4 @@
-In short, Jai could be described as a modern replacement for C, totally alternative to C++.
+In short, Jai could be described as a data-oriented modern replacement for C alternative to C++ and the OOP culture.
 
 ### Coherent semantics and syntax
 All reserved words, symbols, and constructs are meant to get overall consistency and clarity of intent, even if using a simple and terse syntax.
@@ -22,7 +22,7 @@ The language syntax facilitates code evolution by making it easy to generalize t
 No use of external or additional tools: the build process and its parameters are specified in the source code itself, via normal functions that the compiler understands.
 
 ### Data-oriented design features
-The language is aimed toward efficient bulk data manipulation, and transformation of data streams, instead than focusing on data ownership abstractions, typical of so-called OOP languages. 
+The language is aimed toward efficient bulk data manipulation, and transformation of data streams, instead of focusing on data ownership abstractions, typical of so-called OOP languages. 
 
 ### Introspection and run-time type information
 Static type information for every data type is available at runtime and can be used conveniently by the programmer to implement features available in other dynamically typed languages.
