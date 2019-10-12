@@ -9,12 +9,12 @@
 | #import          | Import a Library file
 | #insert          | ...
 | #intrinsic       | Use the intrinsic version of the procedure based on CPU specific instruction.
-| #load            | Load another jai file
+| #load            | Load another Jai file
 | #must            | ...
 | #poke_name       | ...
 | #run             | Run a procedure at compile time
 | #scope_file      | The following declarations are restricted to the current file
-| #through         | ...
+| #through         | Used in switch-like statements
 
 
 ---
