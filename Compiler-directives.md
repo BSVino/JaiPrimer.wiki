@@ -15,6 +15,7 @@
 | #run             | Run a procedure at compile time
 | #scope_file      | The following declarations are restricted to the current file
 | #through         | Used in switch-like statements
+| @NoSerialize     | A game engine directive for the game editor connected to a field in a data structrure
 
 
 ---
