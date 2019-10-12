@@ -20,6 +20,7 @@
 
 ## Game engine / Game editor
 Game engine directives for the game editor connected to the fields of entities data structures
+
 |Directive         | Meaning
 |---               |---
 | @NoSerialize     | The field won't be saved in the level file
