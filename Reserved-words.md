@@ -14,19 +14,20 @@ else | alternative conditional execution
 enum | declaration of a set of constants
 false | boolean value
 float | primitive single-precision floating-point type
-for | defined length loop
-if | conditional evaluation
-inline | compiler directive will expand the following code inline
-int | primitive integer type s32 (signed 32 bits) alias
-it | current for loop default unnamed iterated element
-it_index | current for loop iteration index
-null | undefined memory address
-operator | overload of an operator symbol
-return | returns a value or a set of values form a function
-struct | aggregated data type definition statement
-true | boolean value
-using | compiler instruction that imports a name in the current scope
-while | undefined length loop iterator
+for           | defined length loop
+if            | conditional evaluation
+inline        | compiler directive will expand the following code inline
+int           | primitive integer type s32 (signed 32 bits) alias
+is_constant   | compile-time evaluation of constexpr
+it            | current for loop default unnamed iterated element
+it_index      | current for loop iteration index
+null          | undefined memory address
+operator      | overload of an operator symbol
+return        | returns a value or a set of values form a function
+struct        | aggregated data type definition statement
+true          | boolean value
+using         | compiler instruction that imports a name in the current scope
+while         | undefined length loop iterator
 
 ---
 ### Navigate 
