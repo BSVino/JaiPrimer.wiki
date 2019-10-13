@@ -1,7 +1,7 @@
 ### Warning
 This is only a quick reference. There are many subtle nuances related to many symbols.
-(a) Some symbols are used multiple times with different meanings in different contexts.
 
+(a) Some symbols are used multiple times with different meanings in different contexts.
 
 ## Punctuation:
 
@@ -21,10 +21,10 @@ This is only a quick reference. There are many subtle nuances related to many sy
 |:        | Declaration of a variable with the type defined explicitly by the programmer (a) |
 |\=       | Assignment operator (a) |
 |:=       | Declaration and assignment with data type inferred by the compiler |
-|::       | Constant declaration and assignment of a: 
-|         |  * value with data type inferred by the compiler 
-|         |  * reusable code block: procedure/function 
-|         |  * user defined type: struct/enum/... |
+|::       | Constant declaration and assignment of: 
+|         |  * a value with data type inferred by the compiler 
+|         |  * a reusable code block: procedure/function 
+|         |  * a user defined type: struct/enum/... |
 |""       | Static string declaration |
 
 
