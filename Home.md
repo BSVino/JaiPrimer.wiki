@@ -15,6 +15,10 @@
 * [Symbols](./symbols)
 * [Compiler directives](./compiler-directives)
 
+#### Setup
+
+* [Dev Tools](./dev-tools)
+
 #### Types, constants, variables
 * Native types
 * Constants
