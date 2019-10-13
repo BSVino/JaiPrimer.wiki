@@ -42,4 +42,6 @@ defer salutation;
 powerup := "enchanted crystals";
 message_items := (:string: player, "you are getting low on mana. Get some", powerup);                                                 
 warning_message := concatenate(..message_items, " ");
+defer warning_message ;   
+
 ```
