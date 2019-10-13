@@ -2,7 +2,7 @@
 
 #### [Introduction](./Introduction)
 * [Philosophy](./Philosophy)
-* [Why Jay?](./Why-Jay%3F)
+* [Why Jay?](./Why-Jai%3F)
 * [Disclaimers](./Disclaimers)
 * [Brief description](./Brief-description)
 * [Raw material](./Raw-material)
