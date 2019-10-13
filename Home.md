@@ -41,6 +41,7 @@
 * 
 
 #### Advanced features
+* [Metaprogramming](./Metaprogramming)
 * Templates / Generics
 *
 
