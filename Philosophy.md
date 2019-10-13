@@ -33,7 +33,7 @@ Game programmers should reason about code’s behavior on the range of machines 
 
 Programmers who care about the performance of their software on their target hardware are inhibited by programming languages that sit between them and the hardware.
 In the years because of the availability of more and more powerful hardware, the academic culture about software development has moved away from the real Information Technology concerns (the data) toward the tools used by the programmers (the software).
-The attention was driven toward code, languages, and patterns instead than on the matter of fact of the problems: how to transform data effectively, that should be the true purpose of the software. 
+The attention was driven toward safety and patterns instead than on the matter of fact of the problems: how to transform data effectively, that should be the true purpose of the software. 
 This is nothing new, instead was really clear years ago. Fred Books stated a famous phrase [cit.](https://en.wikiquote.org/wiki/Fred_Brooks) resembled in this brief [intervention](https://youtu.be/rX0ItVEVjHc?t=4543).
 
 The overall result of this culture is that at present time we have super "beefy" hardware, almost everywhere filled with over-bloated Operative systems, that run super-complex user interfaces with very poor performances, assembled using a stack of layers of services, built upon almost unmaintainable aged inherited code.
