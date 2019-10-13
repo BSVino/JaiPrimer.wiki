@@ -49,6 +49,7 @@
 * [Factoring](./Factoring)
 * [Building](./building-pipeline)
 * [Introspection](./Introspection)
+* [DOD](./data-orientation) (In stand-by status)
 
 #### [Libraries](./Libraries)
 * [Basic](./Libraries/#basic)
