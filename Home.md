@@ -43,6 +43,7 @@
 * [Metaprogramming](./Metaprogramming)
 * [Polymorphism](./Polymorphism)
 * [Inlining](./Inlining)
+* [Memory management](./memory-management)
 
 #### Concepts
 * [Factoring](./Factoring)
