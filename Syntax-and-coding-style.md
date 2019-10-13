@@ -10,10 +10,10 @@ At the very first beginning, the Jay language was somewhat similar to C with som
 /* A strange /* nested */ comment */ 
 ```
 ### Constants
-```jai
-RED    :: 0x04586;
-PI     :: 3.14;
-PLAYER :: "Unnamed";
+```cpp
+ALERT  :: 0xFFAA00;           // An hexadecimal constant
+RAW_PI :: 3.1416;             // A floating point constant
+ROLE_1 :: "Wizard";           // A static string constant
 ```
 *Style*: prefer using all upper case naming convention;
 
@@ -25,7 +25,7 @@ The syntax `name: type = value;` specifies that a variable named `name` is of th
 If the `type` is omitted it will be automatically inferred by the compiler.
 
 Some examples:
-``` cpp
+```cpp
 
 // Unassigned declarations will be initialized to default values (zeroes) unless specified
 counter     : int;    // Signed 32 bit integer
@@ -35,20 +35,20 @@ flags       : u8;     // Unsigned 8 bit integer
 // Declarations and assignments
 counter     : int = 0;                 // Simple signed 32 bits integer with assignment
 mode        := 10;                     // Type int automatically inferred by the compiler
-area        : float = r * r * PI;      // Single precision 32 bit floating point
+area        : float = r * r * RAW_PI;  // Single precision 32 bit floating point
 average     := 0.5 * (x+y);            // Another float automatically inferred by the compiler
 message     : string = "Hello ";       // A standard native unicode 16 bit char string
 name        := "Sailor";               // Type string automatically inferred by the compiler
 
 // Multiple declarations
-r1, r2: Quaternion = q(1, 0, 0, 0);    // Declare two quaternions initialized with a default value
+r1, r2: Quaternion = q(1, 0, 0, 0);    // Declare two quaternions initialized with a default value by a factory function
 v1, v2: Vector3 = ---;                 // Declare two 3D vectors both assigned to uninitialized values
 
 ```
 *Style*: Prefer using all lower case naming convention;
 
 ### Procedures
-``` cpp
+```cpp
 
 // Define a procedure with arguments
 do_something :: (what: string){
@@ -69,7 +69,7 @@ main_loop :: (){
 *Style*: prefer using snake case naming convention for all the compound terms
 
 ### Functions
-``` cpp
+```cpp
 
 // Define a simple function
 square :: (val: float) -> float {
@@ -78,7 +78,7 @@ square :: (val: float) -> float {
 
 // Define a function with multiple unnamed results
 circle_area:: (radious: float) -> float, bool {
-  return square(radious) * PI, radious > 0 ;
+  return square(radious) * RAW_PI, radious > 0 ;
 }
 
 // Define a function with multiple named results
@@ -93,7 +93,7 @@ complex_calc:: (a: float, b: float) -> (r1: float, r2: bool) {
 ```
 
 ### Aggregated data type
-``` cpp
+```cpp
 
 // define a new struct type
 Spring :: struct {
@@ -103,7 +103,7 @@ Spring :: struct {
   current_length : float; // mm
 }
 ```
-*Style*: prefer using capitalization for the first letter of the user-defined type.
+*Style*: prefer using capitalization for the first letter of the user-defined types.
 
 ``` cpp
 // declare a new spring allocate it on the stack and initialize to zeroes
@@ -122,7 +122,7 @@ using a_spring {
 ```
 
 ### Collection data types
-``` cpp
+```cpp
 
 // define a new static array on the stack automatically initialized to zeroes
 storage : [50] int;
@@ -148,8 +148,14 @@ print_int_array :: (a: [] int) {
     }
 }
 ```
-
 Retaining the array size information can help developers avoid the pattern of passing array lengths as additional parameters (see [C2x proposal](https://en.wikipedia.org/wiki/C2x)) and assist in automatic bounds checking (see [C’s Biggest Mistake](https://digitalmars.com/articles/b44.html)).
+
+### Constat sets: enumerations
+```cpp
+
+to be implemented
+
+```
 
 ---
 ### Navigate 
