@@ -36,12 +36,31 @@ player := "Sailor";
 salutation := concatenate_strings("Hello", player, "How", "are", "you?", aseparator:= " ");   
 // The previous function allocates memory so we need to cleanup         
 defer salutation;    
+```
 
-// It is possible to use arrays to fill the data expected by varargs subroutines. 
-// This way it is not necessary to use named argument calls for the remaining ones.
+It is possible to use arrays to fill the data expected by varargs subroutines. 
+This way it is not necessary to use named argument calls for the remaining ones.
+
+```cpp
 powerup := "enchanted crystals";
 message_items := (:string: player, "you are getting low on mana. Get some", powerup);                                                 
 warning_message := concatenate(..message_items, " ");
 defer warning_message ;   
 
 ```
+
+It is possible to use varargs of type Any and then use RTTI to inspect the passed data and behave accordingly
+
+```cpp
+transform_data( args: .. Any ){
+ for args {
+   if type_of(it) {
+      case bool { ... }
+      ...
+   }  
+ }
+ 
+}
+
+```
+
