@@ -45,6 +45,9 @@
 * Templates / Generics
 *
 
+#### Concepts
+* [Factoring](./Factoring)
+
 #### [Libraries](./Libraries)
 * [Basic](./Libraries/#basic)
 
