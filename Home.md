@@ -37,13 +37,12 @@
 * Return values
 * Overloading / Polymorhism
 * Lambdas
-* Advanced features
-* 
+
 
 #### Advanced features
 * [Metaprogramming](./Metaprogramming)
 * [Polymorphism](./Polymorphism)
-*
+* [Inlining](./Inlining)
 
 #### Concepts
 * [Factoring](./Factoring)
