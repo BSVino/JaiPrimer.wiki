@@ -47,6 +47,7 @@
 
 #### Concepts
 * [Factoring](./Factoring)
+* [Building](./building-pipeline
 
 #### [Libraries](./Libraries)
 * [Basic](./Libraries/#basic)
