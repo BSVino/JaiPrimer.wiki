@@ -1,4 +1,4 @@
-### Acknowledgments
+### Warning
 This is only a quick reference. There are many subtle nuances related to many symbols.
 (a) Some symbols are used multiple times with different meanings in different contexts.
 
