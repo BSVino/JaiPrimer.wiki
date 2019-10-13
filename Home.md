@@ -27,7 +27,7 @@
 * Type-casting
 * Simple user-defined types
 * Aggregated data types
-* Collections data types
+* [Collections](./Collections)
 * Pointers
 
 #### Flow control
