@@ -1,6 +1,6 @@
 ### Acknowledgments
 This is only a quick reference. There are many subtle nuances related to many symbols.
-*) Some symbols are used multiple times with different meanings in different contexts.
+(a) Some symbols are used multiple times with different meanings in different contexts.
 
 
 ## Punctuation:
@@ -18,13 +18,13 @@ This is only a quick reference. There are many subtle nuances related to many sy
 
 |Symbol   | Description |
 |---      | --- |
-|:        | Declaration of a variable with the type defined explicitly by the programmer *) |
-|\=       | Assignment operator 1) |
+|:        | Declaration of a variable with the type defined explicitly by the programmer (a) |
+|\=       | Assignment operator (a) |
 |:=       | Declaration and assignment with data type inferred by the compiler |
 |::       | Constant declaration and assignment of a: 
-|         |  1) value with data type inferred by the compiler 
-|         |  2) procedure/function 
-|         |  3) struct/enum/... |
+|         |  * value with data type inferred by the compiler 
+|         |  * reusable code block: procedure/function 
+|         |  * user defined type: struct/enum/... |
 |""       | Static string declaration |
 
 
@@ -32,8 +32,8 @@ This is only a quick reference. There are many subtle nuances related to many sy
 
 |Symbol   | Description |
 |---      | --- |
-|\==      | Is equal comparison 1) |
-|!=       | Is Not equal comparison 1) |
+|\==      | Is equal comparison (a) |
+|!=       | Is Not equal comparison (a) |
 |!        | Logic NOT operator |
 |&&       | Logic AND operator |
 |\|\|     | Logic OR operator |
@@ -48,14 +48,18 @@ This is only a quick reference. There are many subtle nuances related to many sy
 |---      | --- |
 |+        | Addition operator |
 |+=       | Addition and assignment operator  |
-|\-       | Subtraction operator 1) |
-|\-=      | Subtraction and assignment operator 1) |
-|\*       | Multiplication operator 1) |
+|++       | Self increment operator |
+|\-       | Subtraction operator (a) |
+|\-=      | Subtraction and assignment operator (a) |
+|--       | Self decrement operator |
+|\*       | Multiplication operator (a) |
 |\*=      | Multiplication and assignment operator  |
 |/        | Floating point division operator |
 |/=       | Floating point division and assignment operator |
+|^        | Exponentiation operator | 
+|^=       | Exponentiation and assignement operator | 
 |%        | Modulus operator |
-|%=       | Modulus operator and assignment operator |
+|%=       | Modulus and assignment operator |
 
 ## Bitwise operators:
 
@@ -82,7 +86,7 @@ This is only a quick reference. There are many subtle nuances related to many sy
 
 |Symbol   | Description |
 |---      | --- |
-|\*       | Pointer type declaration 1) |
+|\*       | Pointer type declaration (a) |
 |<<       | Pointer explicit de-referentiation |
 
 
@@ -100,7 +104,7 @@ This is only a quick reference. There are many subtle nuances related to many sy
 |Symbol   | Description |
 |---      | --- |
 |->       | Function return type or types |
-|:        | Explicit rename of the iterator 1) |
+|:        | Explicit rename of the iterator in for loops (a) |
 |`        | Backtick Declare an entity from an outer scope |
 |<-       | Access an entity from an outer scope  |
 |xx       | !!! Seen a couple of times... Dunno what the hell is that !! |
