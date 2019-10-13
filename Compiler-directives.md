@@ -15,6 +15,7 @@
 | #intrinsic       | Use the intrinsic version of the procedure based on CPU specific instruction.
 | #load            | Load another Jai file
 | #must            | ...
+| #no_abc{}        | No array bounds checking
 | #poke_name       | ...
 | #run             | Run a procedure at compile time
 | #scope_file      | The declarations in the following block are restricted to the current file
