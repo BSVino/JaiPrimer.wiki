@@ -15,7 +15,7 @@ is_empty := ! cast(bool) arr;        // save a flag
 Must be explicit so eg. you can't pass an array to a procedure that expects a boolean as an argument.  
 
 
-The cast is implicit if the array name is placed in an if conditional statement. 
+The cast is implicit if the array name is placed in an `if` or in a `while` conditional statement. 
 ```cpp
 
 arr : [..] float;                    // define a variable lenght array
