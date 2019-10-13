@@ -1,6 +1,6 @@
 ### Acknowledgments
 This is only a quick reference. There are many subtle nuances related to many symbols.
-1) Some symbols are used multiple times with different meanings in several different contexts.
+*) Some symbols are used multiple times with different meanings in different contexts.
 
 
 ## Punctuation:
@@ -18,7 +18,7 @@ This is only a quick reference. There are many subtle nuances related to many sy
 
 |Symbol   | Description |
 |---      | --- |
-|:        | Declaration of a variable with the type defined explicitly by the programmer 1) |
+|:        | Declaration of a variable with the type defined explicitly by the programmer *) |
 |\=       | Assignment operator 1) |
 |:=       | Declaration and assignment with data type inferred by the compiler |
 |::       | Constant declaration and assignment of a: 
