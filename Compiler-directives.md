@@ -21,7 +21,7 @@
 | #scope_file      | The declarations in the following block are restricted to the current file
 | #through         | Used in switch-like statements
 
-## Game engine / Game editor
+## Notes / Game engine / Game editor
 Game engine directives for the game editor connected to the fields of entities data structures
 
 |Directive         | Meaning
@@ -31,6 +31,7 @@ Game engine directives for the game editor connected to the fields of entities d
 | @Vn-m            | Where n and m are numbers. Related to the Entity version.
 | @Pid             | Unique identifier of the entity 
 | @DoNotDisplay    | By default the loaded entity won't be displayed
+| @PrintLike       | ...
 
 
 ---
