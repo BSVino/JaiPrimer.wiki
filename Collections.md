@@ -25,4 +25,4 @@ if arr {                             // If the array now contains some values
 } 
 
 ```
-This is because if statements have a so-called "lacks conversion of bools" that checks for availability of an implicit truthiness conversion.
+This is because if statements have a so-called "lacks conversion of bools" that checks for availability of an implicit type-safe defined truthiness conversion.
