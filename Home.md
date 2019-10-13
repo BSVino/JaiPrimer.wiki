@@ -42,7 +42,7 @@
 
 #### Advanced features
 * [Metaprogramming](./Metaprogramming)
-* Templates / Generics
+* [Polymorphism](./Polymorphism)
 *
 
 #### Concepts
