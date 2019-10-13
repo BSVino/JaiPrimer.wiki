@@ -34,7 +34,7 @@ concatenate_strings::(
 
 player := "Sailor";
 salutation := concatenate_strings("Hello", player, "How", "are", "you?", aseparator:= " ");   
-// The previous function allocates memory so we need to cleanup         
+// The previous function allocates memory so accordingly with the current context we should need to cleanup         
 defer salutation;    
 ```
 
