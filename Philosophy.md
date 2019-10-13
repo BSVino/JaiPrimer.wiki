@@ -44,4 +44,4 @@ Jai tries to give to the programmers a more data-oriented approach to software d
 ### Navigate 
 * [Home](./) 
 * [Back: Introduction](./Introduction) 
-* [Next: Why jay?](./Why-Jay)
+* [Next: Why jay?](./Why-Jai%3F)
