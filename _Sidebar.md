@@ -29,6 +29,7 @@
 * Composition of Structs
 *
 #### Advanced features
+* [Metaprogramming](./Metaprogramming)
 * Templates / Generics
 *
 #### [Libraries](./Libraries)
