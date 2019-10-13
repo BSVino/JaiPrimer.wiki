@@ -107,7 +107,7 @@ This is only a quick reference. There are many subtle nuances related to many sy
 |:        | Explicit rename of the iterator in for loops (a) |
 |`        | Backtick Declare an entity from an outer scope |
 |<-       | Access an entity from an outer scope  |
-|xx       | !!! Seen a couple of times... Dunno what the hell is that !! |
+|xx       | Auto cast |
 |---      | Explicitly not initialized |
 
 
