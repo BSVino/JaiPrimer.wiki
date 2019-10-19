@@ -10,6 +10,7 @@ These documents follow the same principle idea behind Jai: "experiment and try t
 
 ---
 ### Navigate 
-* [Home](./) 
-* [Back: Why Jay?](./Why-Jai%3F) 
 * [Next: Brief Description](./Brief-Description)
+* [Back: Why Jay?](./Why-Jai%3F) 
+* [Home](./) 
+
