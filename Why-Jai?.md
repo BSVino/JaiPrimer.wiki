@@ -22,6 +22,7 @@ Its time for the braves to engage an ambitious endeavor (cit.), if it will produ
 
 ---
 ### Navigate 
-* [Home](./) 
-* [Back: Philosophy](./Philosophy) 
 * [Next: Disclaimers](./Disclaimers)
+* [Back: Philosophy](./Philosophy) 
+* [Home](./) 
+
