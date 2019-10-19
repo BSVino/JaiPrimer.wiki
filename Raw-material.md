@@ -1,11 +1,13 @@
-The documents in this page come from the original BSVino's files but now are obsolete and need heavy rearrangement. 
-ASAP this text will be updated and moved from here.
+The documentation on this page comes from the original BSVino's files that now are almost obsolete.
+Most of the content was already excerpted and rearranged.
+ASAP this text will be updated and moved from here so feel free to skip this section if you prefer. 
 
 ---
 ### Navigate 
-* [Home](./) 
-* [Back: Brief description](./Brief-description) 
 * [Next: Before starting](./Before-starting)
+* [Back: Brief description](./Brief-description) 
+* [Home](./) 
+
 
 ---
 
