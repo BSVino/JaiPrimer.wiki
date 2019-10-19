@@ -24,5 +24,5 @@ The expectations upon this programming language were very high because of the ov
 
 ---
 ### Navigate 
-* [Home](./) 
 * [Next: Philosophy](./Philosophy)
+* [Home](./) 
