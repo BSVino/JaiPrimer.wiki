@@ -1,6 +1,6 @@
 ## A tiny taste of the language
 
-At the very first beginning, the Jay language was somewhat similar to C with some funny constructs. Now that is more mature a lot of weird syntaxes started to appear so as a first impact you can get a bit confused.
+At the very first beginning, the Jay language was somewhat similar to C with some constructs somewhat inspired by other languages. Now that is more mature a lot of weird syntaxes started to appear so as a first impact you can get a bit confused.
 
 
 ### Comments
