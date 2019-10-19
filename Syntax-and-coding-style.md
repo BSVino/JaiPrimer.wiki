@@ -1,6 +1,6 @@
-## A tiny taste of the language
+# A really tiny taste of the language
 
-In the beginning, the Jai language was similar to C with some constructs somewhat inspired by other languages. Now that the language is more mature some weird syntaxes started to appear so as a first impact you might get a bit confused. In this brief intro, we'll take a look at the very basic stuff.
+In the beginning, the Jai language was similar to C with some constructs somewhat inspired by other languages. Now that the language is more mature some weird syntaxes started to appear so as a first impact you might get a bit confused. In this brief intro, to begin to familiarize with the syntax we'll take a look at the very basic stuff.
 
 
 ### Comments
@@ -49,6 +49,9 @@ v1, v2: Vector3 = ---;
 *Style*: Prefer using all lower case naming convention;
 
 ### Procedures
+
+Are reusable blocks of code that might accept arguments.
+
 ```cpp
 
 // Define a procedure with arguments
@@ -67,6 +70,7 @@ main_loop :: () -> void{
 }
 
 ```
+Originally procedures were functions that don't return any value ( -> void ) as in C. But now you can omit the return value.
 *Style*: prefer using snake case naming convention for procedures and all the compound terms
 
 ### Functions
@@ -95,7 +99,7 @@ complex_calc:: (a: float, b: float) -> (result: float, success: bool) {
 *Note*: In the second case, the names for the results are only descriptive. (This might change in the future)
 
 
-### Aggregated data type
+### Aggregated data types: structs
 ```cpp
 
 // define a new struct type
@@ -137,7 +141,8 @@ get_current_length(a_spring: Spring){
 
 ```
 
-### Collection data types
+### Basic collection data type: arrays
+
 ```cpp
 
 // define a new static array on the stack automatically initialized to zeroes
@@ -166,7 +171,9 @@ print_int_array :: (a: [] int) {
 ```
 Retaining the array size information can help developers avoid the pattern of passing array lengths as additional parameters (see [C2x proposal](https://en.wikipedia.org/wiki/C2x)) and assist in automatic bounds checking (see [C’s Biggest Mistake](https://digitalmars.com/articles/b44.html)).
 
-### Constat sets: enumerations
+*Note*: The libraries of the language have many other useful and powerful collection data types already defined.
+
+### Constant sets data types: enumerations
 ```cpp
 
 Player_roles :: enum {
