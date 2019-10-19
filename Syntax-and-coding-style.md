@@ -71,6 +71,7 @@ main_loop :: () -> void{
 
 ```
 Originally procedures were functions that don't return any value ( -> void ) as in C. But now you can omit the return value.
+
 *Style*: prefer using snake case naming convention for procedures and all the compound terms
 
 ### Functions
