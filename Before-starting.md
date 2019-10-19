@@ -6,6 +6,7 @@ So since this is a primer there is a brief and schematic list of terms collected
 
 ---
 ### Navigation
-* [Home](./)
-* [Back: Brief description](./brief-description)
 * [Next: Syntax and coding style](./syntax-and-coding-style)
+* [Back: Brief description](./brief-description)
+* [Home](./)
+
