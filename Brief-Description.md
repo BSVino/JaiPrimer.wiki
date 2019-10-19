@@ -42,6 +42,6 @@ The compiler gives advanced code statistics using also a graphic representation 
 
 ---
 ### Navigate 
-* [Home](./) 
-* [Back: Disclaimers](./Disclaimers) 
 * [Next: Raw material](./Raw-material)
+* [Back: Disclaimers](./Disclaimers) 
+* [Home](./) 
