@@ -11,7 +11,7 @@ Especially if compared to the productivity tools available using C# with Visual 
 *WARNING*: These documents follow the same principle idea behind Jai: "experiment and try to get the things done quick-and-dirty". 
 So there will be many drafted and missing parts, full of errors.
 
-Since this is a wiki if you are interested feel free to contribute!
+Since this is a wiki and until the author won't release an official version of the documentation if you are interested feel free to contribute!
 
 ---
 ### Navigate 
