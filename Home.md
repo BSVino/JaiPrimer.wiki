@@ -20,7 +20,7 @@
 * [Dev Tools](./dev-tools)
 
 #### Types, constants, variables
-* Native types
+* [Native types](./native-types)
 * Constants
 * Variables and assignments
 * Expressions and operators
