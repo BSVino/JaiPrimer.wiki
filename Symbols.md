@@ -117,6 +117,6 @@ This is only a quick reference. There are some subtle nuances related to some sy
 
 ---
 ### Navigate 
-* [Home](./) 
-* [Back: Reserved words](./reserved-words)
 * [Next: Compiler directives](./compiler-directives)
+* [Back: Reserved words](./reserved-words)
+* [Home](./) 
