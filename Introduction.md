@@ -8,10 +8,13 @@ It is an imperative static/strongly typed procedural language similar to C, but 
 The development of the new language started in late September 2014 after the famous video on youtube [Ideas about a new programming language for games](https://www.youtube.com/watch?v=TH9VCN6UkyQ). 
 
 ### Purpose
-Jai is meant to be a language aimed to get the best performance with no compromises: a tool specifically designed for videogames and complex simulations that will run on given hardware at the highest possible speed. But thanks to its flexibility, at the moment Jai might be considered a general-purpose programming language that could be used for any task, especially by senior programmers "who know all the time what they are doing" (cit.).
+Jai is meant to be a language aimed to get the best performance with no compromises: a tool specifically designed for videogames and complex simulations that will allow making programs that will run on given hardware at the highest possible speed. But thanks to its flexibility, at the moment Jai might be considered a general-purpose programming language that could be used for any task, even embedded systems, especially by senior programmers "who know all the time what they are doing" (cit.).
 
 ### Performance
 The expected performances of the _unoptimized_ resulting machine code will be "for sure better than equivalent C++ code and at least as good as the performances obtainable by hand made carefully crafted equivalent C code" (cit.).
+
+### The situation
+The software industry has so many problems and it is time to have people "working seriously on tools that allow making the software more robust, more analyzable and more manipulatable as a solid object, instead than a super fragile thing that could fall apart any time you touch it" ([cit.](https://youtu.be/RuNr092aXIw?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=438)). 
 
 ### Development
 As for now (09/2019) the language and its compiler are still in development and are under a strong proof-of-concept testing through the development of a commercial multiplatform videogame named _Sokoban_. So as of yet are unavailable to the general public.
