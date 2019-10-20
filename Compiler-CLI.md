@@ -2,20 +2,23 @@
 
 The compiler has this command line syntax call.
 
-`jai.exe <filename> <args> -- <user_args>`
+`jai.exe <filename> <std_args> -- <user_args>`
 
 Where:
 * \<filename\> is the entry point of the program, usually with the .jai extension
-* \<args\> are the standard arguments of the compiler
+* \<std_args\> are the standard arguments of the compiler
 * \<user_args\> are the arguments defined by the programmer and used by the metaprogramming routines
 
-|Argument|Meaning|
+The compiler standard arguments are only a few because most of the settings are accessible directly in the code. So even for batch automated build processing of different versions of the program is more effective to use user_args. 
+
+|std_args|Meaning|
 |---|---|
 | | |
 
 
-The user-defined arguments used by metaprogramming must be le last ones and must be separated by the `--` symbol.
-User-defined arguments can be whatever and can be accessed by the call to
+The user-defined arguments used by metaprogramming must be the last ones and must be separated by the `--` symbol.
+
+User-defined arguments can be whatever and can be accessed by the call to:
 ```cpp
 args : [..]string = compiler_get_command_line_arguments();
 
