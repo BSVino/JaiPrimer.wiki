@@ -5,7 +5,7 @@ Unless otherwise noted, at the time of the editing, everything described in thes
 The content of these documents is meant to be updated by the [contributors](./contributors) and by the community of the followers of the programming language until the creator will, eventually and hopefully, release an official version. 
 Especially if enough people "will bother him enough" (cit.). 
 
-These documents are intended as a base to familiarize themselves with the language and being able to read the code while following the videos that the author broadcasts.
+These documents are intended as a base to familiarize themselves with the language and being able to read the code while following the videos that the author broadcasts. Because most of all are still [waiting](https://youtu.be/y-d6GXNsbX4?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=200) for it.
 
 A further purpose is to help contributors to write some IDE/editors plugins. These will be useful to help the coders that will use the language because using the Emacs editor, as the author does, doesn't seem optimal choice.
 Especially if compared to the productivity tools available using C# with Visual Studio, or Typescript with Vs Code or Python with PyCharm. Sometimes the author declared that eventually, he will write his own editor (cit.). 
