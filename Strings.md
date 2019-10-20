@@ -6,7 +6,7 @@ To use Jai strings with external libraries that need null-terminated strings som
 
 ### Escape sequences
 
-To insert into the strings special characters not supported by the editor in use are available several special escape sequences.
+To insert into the strings special characters, or foreign characters not supported by the editor in use (eg. for internationalization), or to create effects on the console are available several special escape sequences.
 
 Esc|Description
 ---|---
@@ -24,7 +24,7 @@ Esc|Description
 
 [Escape sequences](https://en.wikipedia.org/wiki/ANSI_escape_code) are used by the print statement to produce formatted output effects on the console.
 
-A simple effect on the console's output can achieved in this way:
+A simple effect on the console's output can be achieved in this way:
 ```cpp
 ESC_RED :: "\e[31m";
 ESC_STD :: "\e[0m";
