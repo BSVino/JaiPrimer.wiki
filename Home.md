@@ -18,7 +18,11 @@
 #### Setup
 
 * [Dev Tools](./dev-tools)
-* [Compiler CLI](./compiler-cli)
+
+#### Compiler
+
+* [CLI](./compiler-cli)
+* [Errors](./compiler-errors)
 
 #### Types, constants, variables
 * [Native types](./native-types)
