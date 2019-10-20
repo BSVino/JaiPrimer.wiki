@@ -1,6 +1,6 @@
 # Command Line Interface
 
-The compiler has this command line syntax call.
+The compiler has the following command-line syntax.
 
 `jai.exe <filename> <std_args> -- <user_args>`
 
