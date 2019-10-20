@@ -1,5 +1,7 @@
 ### Warning
-This is only a quick reference. There are many subtle nuances related to many symbols.
+WARNING: everything related to symbols is still subject to changes.
+
+This is only a quick reference. There are some subtle nuances related to some symbols.
 
 (a) Some symbols are used multiple times with different meanings in different contexts.
 
@@ -10,8 +12,10 @@ This is only a quick reference. There are many subtle nuances related to many sy
 |;        | End of statement |
 |.        | Navigation to contained sub item or data fragment |
 |,        | List element separator |
-|\{ \}    | Scope delimitation |
-|\( \)    | List of arguments or values |
+|\{ ... \}    | Scope delimitation |
+|\( ... \)    | List of arguments or values |
+|" ... "       | Static string declaration |
+|' ... '       | Operator defined by the user |
 
 
 ## Declaration/Allocation and Assignment:
@@ -25,7 +29,7 @@ This is only a quick reference. There are many subtle nuances related to many sy
 |         |  * a value with data type inferred by the compiler 
 |         |  * a reusable code block: procedure/function 
 |         |  * a user defined type: struct/enum/... |
-|""       | Static string declaration |
+
 
 
 ## Boolean/Logic/Comparison operators:
@@ -77,7 +81,7 @@ This is only a quick reference. There are many subtle nuances related to many sy
 
 |Symbol   | Description |
 |---      | --- |
-|\[ \]    | Array |
+|\[ N \]  | Static Array of length N |
 |\[..\]   | Variable length array |
 |..       | Range operator |
 
