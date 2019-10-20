@@ -20,6 +20,7 @@
 | #run             | Run a procedure at compile time
 | #scope_file      | The declarations in the following block are restricted to the current file
 | #through         | Used in switch-like statements
+| #type            | Used in polymorphic procedures arguments, polymorphic structs and procedure pointers
 
 ## Notes / Game engine / Game editor
 Game engine directives for the game editor connected to the fields of entities data structures
