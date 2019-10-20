@@ -19,6 +19,7 @@
 | #must            | Used to mark function's return values that must be assigned to a variable
 | #no_abc{}        | No array bounds checking
 | #poke_name       | ...
+| #procedure_of_call | Used to get a pointer to a specific version of an overloaded procedure (3)
 | #run             | Run a procedure at compile time
 | #scope_file      | The declarations in the following block are restricted to the current file
 | #through         | Used in switch-like statements
@@ -27,7 +28,7 @@
 #### References
 1) [Youtube video 2018/06/06](https://youtu.be/y-d6GXNsbX4?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=2410)
 2) [Youtube video 2018/06/06](https://youtu.be/y-d6GXNsbX4?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=1920)
-
+3) [Youtube video 2018/06/06](https://youtu.be/y-d6GXNsbX4?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=2732)
 
 
 ## Notes / Game engine / Game editor
