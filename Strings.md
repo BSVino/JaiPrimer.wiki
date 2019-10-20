@@ -11,14 +11,14 @@ To insert into the strings special characters not supported by the editor in use
 Esc|Description
 ---|---
 \0| NUL ASCII character for null terminated strings
-\n| New line
-\t| Tab
-\r| Carriage return
-\"| Double quotes symbol
-\\| Backslash symbol
+\n| New line character
+\t| Tab character
+\r| Carriage return character
+\\"| Double quotes character
+\\\| Backslash character
 \ennn|
 \xnn|Hexadecimal value
 \dnnn| Decimal value
-\unnn| Unicode 16bit value 
-\Unnnnnnn| Unicode 32 bit value
+\unnnn| Unicode 16bit value 
+\Unnnnnnnn| Unicode 32 bit value
 
