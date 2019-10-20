@@ -24,6 +24,8 @@ args : [..]string = compiler_get_command_line_arguments();
 
 ```
 
+#### Reference [Youtube video 2018/06/06/](https://youtu.be/y-d6GXNsbX4?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=316)
+
 A convenient way to set up different versions of a program by specifying different user_args is by creating a series of tiny wrapper files and passing the arguments to the compiler using code:
 
 ```cpp
