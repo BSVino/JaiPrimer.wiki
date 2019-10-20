@@ -4,6 +4,8 @@
 |Directive         | Meaning
 |---               |---
 | #assert()        | Static compiler assertion eg. used to target a specific OS
+| #bake_constants  | Applied on polymorphic procedures to create a specific version that accepts a specific type (1)
+| #bake_arguments  | Applied on polymorphic procedures to create a specific version with a specific argument (1) 
 | #compiler        | ...
 | #complete        | ...
 | #expand          | ...
@@ -20,7 +22,13 @@
 | #run             | Run a procedure at compile time
 | #scope_file      | The declarations in the following block are restricted to the current file
 | #through         | Used in switch-like statements
-| #type            | Used in polymorphic procedures arguments, polymorphic structs and procedure pointers
+| #type            | Used in polymorphic procedures arguments, polymorphic structs and procedure pointers (2)
+
+#### References
+1) [Youtube video 2018/06/06](https://youtu.be/y-d6GXNsbX4?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=2410)
+2) [Youtube video 2018/06/06](https://youtu.be/y-d6GXNsbX4?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=1920)
+
+
 
 ## Notes / Game engine / Game editor
 Game engine directives for the game editor connected to the fields of entities data structures
