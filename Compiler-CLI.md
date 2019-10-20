@@ -38,4 +38,8 @@ args :: {:string: "x64", "os=linux", "-speed", "ver=1.0.2", "deploy=steam" };
 };
 
 ```
- 
+
+All this allows the programmer to deal with different operating systems without the need for using other different tools to build the programs.
+
+The entire language can work also as a scripting tool for operations automation.
+
