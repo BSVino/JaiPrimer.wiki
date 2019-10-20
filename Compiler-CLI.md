@@ -40,7 +40,7 @@ args :: {:string: "x64", "os=linux", "-speed", "ver=1.0.2", "deploy=steam" };
 };
 
 ```
-* Reference: [Youtube video 2018/06/06](https://youtu.be/y-d6GXNsbX4?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=935)*
+*Reference: [Youtube video 2018/06/06](https://youtu.be/y-d6GXNsbX4?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=935)*
 
 All this allows the programmer to deal with different operating systems without the need for using other different tools to build the programs.
 
