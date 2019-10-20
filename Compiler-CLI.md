@@ -2,12 +2,12 @@
 
 The compiler has this command line syntax call.
 
-jai.exe <filename> <args> -- <user_args>
+jai.exe \<filename\> \<args\> -- \<user_args\>
 
 Where:
-* <filename> is the entry point of the program, usually with the .jai extension
-* <args> are the standard arguments of the compiler
-* <user_args> are the arguments defined by the programmer and used by the metaprogramming routines
+* \<filename\> is the entry point of the program, usually with the .jai extension
+* \<args\> are the standard arguments of the compiler
+* \<user_args\> are the arguments defined by the programmer and used by the metaprogramming routines
 
 |Argument|Meaning|
 |---|---|
