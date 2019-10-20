@@ -1,4 +1,4 @@
-The Jay language contains a relatively small set of reserved keywords:
+The Jai language contains a relatively small set of reserved keywords:
 
 Word | Brief description
 ---|---
