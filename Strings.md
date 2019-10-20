@@ -24,7 +24,7 @@ Esc|Description
 
 [Escape sequences](https://en.wikipedia.org/wiki/ANSI_escape_code) are used by the print statement to produce formatted output effects on the console.
 
-A simple effect can achieved in this way:
+A simple effect on the console's output can achieved in this way:
 ```cpp
 ESC_RED :: "\e[31m";
 ESC_STD :: "\e[0m";
@@ -33,7 +33,7 @@ print ("This value is %IMPORTANT !%, ESC_RED, ESC_STD);
 
 ```
 
-The simpler formatting is the use of colors. But be warned that many console programs don't support colors very well and some are better than others specially for [true colors](https://gist.github.com/XVilka/8346728).  
+But be warned that many console programs don't support colors very well and some are better than others specially for [true colors](https://gist.github.com/XVilka/8346728).  
 
 
 
