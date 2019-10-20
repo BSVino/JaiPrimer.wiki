@@ -23,6 +23,7 @@
 
 * [CLI](./compiler-cli)
 * [Errors](./compiler-errors)
+* [Building](./building-pipeline)
 
 #### Types, constants, variables
 * [Native types](./native-types)
@@ -56,7 +57,6 @@
 
 #### Concepts
 * [Factoring](./Factoring)
-* [Building](./building-pipeline)
 * [Introspection](./Introspection)
 * [DOD](./data-orientation) (In stand-by status)
 
