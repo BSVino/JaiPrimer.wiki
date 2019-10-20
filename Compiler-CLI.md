@@ -13,7 +13,7 @@ The compiler standard arguments are only a few because most of the settings are 
 
 |std_args|Meaning|
 |---|---|
-| | |
+|-no_color | The error messages output will be monochrome |
 
 
 The user-defined arguments used by metaprogramming must be the last ones and must be separated by the `--` symbol.
