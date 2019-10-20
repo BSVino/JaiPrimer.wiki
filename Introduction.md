@@ -13,7 +13,7 @@ Jai is meant to be a language aimed to get the best performance with no compromi
 ### Performance
 The expected performances of the _unoptimized_ resulting machine code will be "for sure better than equivalent C++ code and at least as good as the performances obtainable by hand made carefully crafted equivalent C code" ([cit.](https://youtu.be/RuNr092aXIw?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=1341)).
 
-### The situation
+### Situation
 The software industry has so many problems and it is time to have people "working seriously on tools that allow making the software more robust, more analyzable and more manipulatable as a solid object, instead than a super fragile thing that could fall apart any time you touch it" ([cit.](https://youtu.be/RuNr092aXIw?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=438)). 
 
 ### Development
