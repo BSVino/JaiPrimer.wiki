@@ -15,7 +15,7 @@ Esc|Description
 \t| Tab character
 \r| Carriage return character
 \\"| Double quotes character
-\\\\| Backslash character
+\\\\ | Backslash character
 \ennn| Escape sequence
 \xnn|Hexadecimal value
 \dnnn| Decimal value
