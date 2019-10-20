@@ -37,6 +37,5 @@ print ("This value is %IMPORTANT !%, ESC_RED, ESC_STD);
 But be warned that many terminal emulators and console programs don't support escape sequences very well and some are better than others specially for [true colors](https://gist.github.com/XVilka/8346728).  
 
 #### References
----
 [Youtube stream 2018/06/06](https://youtu.be/y-d6GXNsbX4?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=1422)
 
