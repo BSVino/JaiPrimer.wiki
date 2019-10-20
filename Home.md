@@ -34,6 +34,7 @@
 * Simple user-defined types
 * Aggregated data types
 * [Collections](./Collections)
+* [Strings](./Strings)
 * Pointers
 
 #### Flow control
