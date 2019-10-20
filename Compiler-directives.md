@@ -20,6 +20,7 @@
 | #no_abc{}        | No array bounds checking
 | #poke_name       | ...
 | #procedure_of_call | Used to get a pointer to a specific version of an overloaded procedure (3)
+| #program_export  | Marks a procedure as exportable from a file to the global scope
 | #run             | Run a procedure at compile time
 | #scope_file      | The declarations in the following block are restricted to the current file
 | #through         | Used in switch-like statements
