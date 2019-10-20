@@ -1,5 +1,5 @@
 ### Warning
-WARNING: everything related to symbols is still subject to changes.
+Everything related to symbols is still subject to changes.
 
 This is only a quick reference. There are some subtle nuances related to some symbols.
 
