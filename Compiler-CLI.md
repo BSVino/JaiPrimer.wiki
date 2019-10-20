@@ -24,4 +24,18 @@ args : [..]string = compiler_get_command_line_arguments();
 
 ```
 
+A convenient way to set up different versions of a program by specifying different user_args is by creating a series of tiny wrapper files and passing the arguments to the compiler using code:
+
+```cpp
+
+#import "Compiler";
+
+args :: {:string: "x64", "os=linux", "-speed", "ver=1.0.2", "deploy=steam" };
+
+#run {
+  complier_set_command_line_arguments(args);
+  add_build_file("\mygame\src\mygame.jai");
+};
+
+```
  
