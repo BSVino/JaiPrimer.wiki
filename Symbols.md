@@ -91,6 +91,7 @@ This is only a quick reference. There are some subtle nuances related to some sy
 |Symbol   | Description |
 |---      | --- |
 |\*       | Pointer type declaration (a) |
+|\*~      | Relative pointer type declaration |
 |<<       | Pointer explicit de-referentiation |
 
 
