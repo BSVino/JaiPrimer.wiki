@@ -29,3 +29,8 @@ The return type of the procedures or functions that don't return any value.
 Strings in Jai are a collection type, but since are extremely common are treated as a primary type.
 A string is an array of 16 bits Unicode UTF8 characters.
 
+## Type
+...
+
+## Code
+...
