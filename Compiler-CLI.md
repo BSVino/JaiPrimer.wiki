@@ -5,7 +5,7 @@ The compiler has this command line syntax call.
 `jai.exe <filename> <std_args> -- <user_args>`
 
 Where:
-* \<filename\> is the entry point of the program, usually with the .jai extension
+* \<filename\> is the entry point of the program, usually a path with file name with the .jai extension
 * \<std_args\> are the standard arguments of the compiler
 * \<user_args\> are the arguments defined by the programmer and used by the metaprogramming routines
 
@@ -33,7 +33,7 @@ A convenient way to set up different versions of a program by specifying differe
 args :: {:string: "x64", "os=linux", "-speed", "ver=1.0.2", "deploy=steam" };
 
 #run {
-  complier_set_command_line_arguments(args);
+  compiler_set_command_line_arguments(args);
   add_build_file("\mygame\src\mygame.jai");
 };
 
