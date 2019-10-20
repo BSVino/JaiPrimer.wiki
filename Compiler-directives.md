@@ -36,6 +36,7 @@ Game engine directives for the game editor connected to the fields of entities d
 
 ---
 ### Navigate 
-* [Home](./) 
+* [Next: Dev Tools](./dev-tools)
 * [Back: Symbols](./Symbols)
-* [Next: ...]()
+* [Home](./) 
+
