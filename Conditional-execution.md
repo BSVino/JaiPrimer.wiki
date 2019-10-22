@@ -50,7 +50,8 @@ if player.last_event == {
   case Player_event.DEATH;
     play_sound(sound_atlas[Sounds.MOAN_TO_DEATH]);
   case; // this is the classic default case used in many other langauages
+    play_sound(sound_atlas[Sounds.SHORT_BUZZ]);
 }
 
-
 ```
+Reference: [Youtube video 2017/05/27](https://youtu.be/yJukJS81o-k?start=42)
