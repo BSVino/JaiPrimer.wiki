@@ -41,11 +41,15 @@ if monster.is_hit {
 // In Jai is not available a specific reserved word for conditional branching execution, 
 // but it is still possible to use the if statement in the following terse way.
 
-if player.last_event {
-  case Player_event.POWERUP_LVL1 play_sound(sound_atlas[Sounds.POWERUP_1]); 
-  case Player_event.START_JUMP play_sound(sound_atlas[Sounds.JUMP_1]);
+if player.last_event == {
+  case Player_event.POWERUP_LVL1;
+    play_sound(sound_atlas[Sounds.POWERUP_1]); 
+  case Player_event.START_JUMP;
+    play_sound(sound_atlas[Sounds.JUMP_1]);
   ... 
-  case Player_event.DEATH play_sound(sound_atlas[Sounds.MOAN_TO_DEATH]);
+  case Player_event.DEATH;
+    play_sound(sound_atlas[Sounds.MOAN_TO_DEATH]);
+  case; // this is the classic default case used in many other langauages
 }
 
 
