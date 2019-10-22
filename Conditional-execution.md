@@ -54,4 +54,4 @@ if player.last_event == {
 }
 
 ```
-Reference: [Youtube video 2017/05/27](https://youtu.be/yJukJS81o-k?start=42)
+Reference: [Youtube video 2017/05/27](https://youtu.be/yJukJS81o-k?start=40)
