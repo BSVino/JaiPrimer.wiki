@@ -96,7 +96,7 @@ print("% % %\n", v.x, v.y, v.z);
 Or at variable declaration:
 
 ```cpp
-$import "math"
+#import "Basic"
 
 // Define a data structure with special initialization
 Random3 :: struct {
