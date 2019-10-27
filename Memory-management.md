@@ -34,7 +34,19 @@ In Jai like in other languages, it is possible to define custom allocators that 
 
 In Jai's "basic" library, are available several useful allocators with their data structures and related subroutines.
 
-One of the most common and useful is Pool allocator.
+One of the most common and useful is Pool allocator. A pool allocator requests a predefined amount of memory to the operative system, and then, it is responsible to give portions of this memory to the data structures that might need it.
+This technique allows almost inexpensive memory allocation overhead for the data in the pool. 
+
+Internally the data structure that describes the Pool contains several fields that keep track of the operations and how to lay down the data in memory and align the bits to get the best performance and cache friendliness.
+
+Allocations are done sequentially resulting in very fast operations.
+
+Using the Pool, single or atomic memory release or free operations are not supported. The deallocation is made all at once when the pool is no longer required.
+
+This leads to a different memory access pattern against the classic heap memory management model. 
+
+
+ 
 ``` cpp
 
 
