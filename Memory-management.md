@@ -37,18 +37,35 @@ In Jai's "basic" library, are available several useful allocators with their dat
 One of the most common and useful is Pool allocator. A pool allocator requests a predefined amount of memory to the operative system, and then, it is responsible to give portions of this memory to the data structures that might need it.
 This technique allows almost inexpensive memory allocation overhead for the data in the pool. 
 
+Pools are used to manage data structures of different sizes but approximately with the same lifetime.
+
 Internally the data structure that describes the Pool contains several fields that keep track of the operations and how to lay down the data in memory and align the bits to get the best performance and cache friendliness.
 
 Allocations are done sequentially resulting in very fast operations.
 
 Using the Pool, single or atomic memory release or free operations are not supported. The deallocation is made all at once when the pool is no longer required.
 
-This leads to a different memory access pattern against the classic heap memory management model. 
+This leads to a different memory access pattern against the classic heap memory management model.
+
+This is only an example. The programmer has total freedom to create new allocators and associate them with different data types. So for instance, it is possible to do something like this
 
 
- 
 ``` cpp
+#import "Pool"
 
+// a new Pool
+pool: Pool;
+// ??
+set_allocators(*pool);
+// this call will release the entire pool when this scope will close
+defer release(*pool);
+
+// a variable length array
+many_numbers: [..]int;
+// set the funtion that will be called when a new item will be added to the array
+many_numbers.allocator = pool_allocator;
+// set the memory where the items will reside
+many_number.allocator_data = pool;
 
 ```
       
