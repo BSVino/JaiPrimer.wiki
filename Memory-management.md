@@ -55,17 +55,20 @@ This is only an example. The programmer has total freedom to create new allocato
 
 // a new Pool
 pool: Pool;
-// ??
+// Pass the pointer to the pool to the current allocator 
 set_allocators(*pool);
 // this call will release the entire pool when this scope will close
 defer release(*pool);
 
-// a variable length array
+// a variable length array of integers
 many_numbers: [..]int;
 // set the funtion that will be called when a new item will be added to the array
 many_numbers.allocator = pool_allocator;
 // set the memory where the items will reside
 many_number.allocator_data = pool;
+// Now every insertion to the variable lenght array will use the Pool allocator.
+N::2000;
+for 1..N array_add(*many_numbers, cast(int)it );
 
 ```
       
