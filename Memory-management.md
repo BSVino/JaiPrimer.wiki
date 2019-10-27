@@ -23,6 +23,7 @@ delete example; // owned_a and owned_b are also deleted.
 Here, `owned_a` and `owned_b` are marked as being owned by `node`, and will be automatically deleted when the node is deleted. In C++ this is accomplished through a `unique_ptr<T>`, but Jai considers this the wrong way to do it, because the template approach now masks the true type of the object. A `unique_ptr<node>` is no longer a `node`—it’s a `unique_ptr` masquerading as a `node`. It’s preferable to retain the type of `node*`, and retain the properties of `node*`-ness that go along with it, because we don’t really actually care about `unique_ptr` for its own sake.
 
 **CUSTOM ALLOCATORS**
+
 For every application that is aimed at optimal performance, memory allocation is a very important feature.
 Dealing way too often directly with the operative system to get memory and manage the heap may result in large loss of performance. 
 Many modern languages are garbage collected so many programmers don't even know how important memory management is. 
@@ -31,9 +32,13 @@ In Jai, memory management is taken really seriously, and programmers have full a
 
 In Jai like in other languages, it is possible to define custom allocators that are responsible to manage the lifecycle of data in memory.
 
-In Jai's "basic" library, are available several useful data structures with their related subroutines dedicated to this issue.
+In Jai's "basic" library, are available several useful allocators with their data structures and related subroutines.
 
-One of the most common is the Pool allocator.
+One of the most common and useful is Pool allocator.
+``` cpp
+
+
+```
       
  
 … this section is not written yet! Sorry. (Jai provides mechanisms for managing the allocations of an imported library without requiring work from the library writers.)
