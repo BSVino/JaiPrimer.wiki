@@ -30,9 +30,10 @@ Here, `owned_a` and `owned_b` are marked as being owned by `node`, and will be a
 
 **INITIALIZATION**
 
-By default, every data allocated on the heap or on the stack (even fields in data structures) are automatically initialized to zero.
-By doing this, Jai gives a defined consistent behavior that the programmer can leverage to reduce cognitive load even if this has a processing overload that sometimes can be superfluous.
-Do deal with those situations, Jai has the capability to explicitly define that the allocated memory is uninitialized. So the programmer has a further bit of space for potential optimization.
+By default, every allocated data ( both on the heap or on the stack, even fields in data structures) is automatically initialized to zero.
+By doing this, Jai gives a defined consistent behavior that the programmer can leverage to reduce cognitive load.
+Since this has a processing overload, that sometimes can be superfluous, Jai has the capability to explicitly define that the allocated memory will be uninitialized. 
+So the programmer has a further bit of space for potential optimization.
 
 Let see some examples:
 
@@ -51,7 +52,7 @@ print("v.x=%, v.y=%, v.z=%\n", v.x, v.y, v.z);
 $ v.x=0, v.y=0, v.z=0
 ```
 
-For data structures, it is possible to mimic default constructors used in OOP languages. So Jai gives to the programmer the capability to define default special initialization values:
+For data structures, it is possible to mimic default constructors used in OOP languages. Jai gives to the programmer the capability to define default special initialization values:
 
 ```cpp
 
@@ -67,8 +68,8 @@ print("%-%-%\n", v.x, v.y, v.z);
 
 $ 0-1-0
 
-// Allocate an array on the stack
-floor_default_normals : [100,100] Up3DVector;       // A matrix of 10000 Up3DVector
+// Declare and allocate a matrix of 10000 Up3DVector on the stack
+floor_default_normals : [100,100] Up3DVector;
 // Print the data of a specific item in the matrix
 using floor_default_normals [50,50]{
   print("% % %\n", x, y, z);
@@ -77,34 +78,42 @@ $ 0-1-0
 
 ```
 
-Or for special cases where the programmer knows that initialization is unnecessary or redundant it is possible to specify explicitly to do not initialize variables on allocation.
+For special cases when the programmer knows that initialization is unnecessary or redundant, it is possible to specify explicitly to the compiler to not initialize variables on allocation.
 This can be done at the data structure definition:
 
 ```cpp
-Vector3 :: struct {
+RawVector3 :: struct {
     x: float = ---;
     y: float = ---;
     z: float = ---;
 }
-
-v : Vector3;
-print("% % %\n", v.x, v.y, v.z); // Undefined behavior, could print anything
+// Declare and allocate a RawVector3  on the stack
+v : RawVector3;
+// WARNING!! Undefined behavior. Could print anything.
+print("% % %\n", v.x, v.y, v.z); 
 ```
 
 Or at variable declaration:
 
 ```cpp
-Vector3 :: struct {
-    x: float = 1;
-    y: float = 4;
-    z: float = 9;
+$import "math"
+
+// Define a data structure with special initialization
+Random3 :: struct {
+    x: float = random(-1.0, 1.0);
+    y: float = random(-1.0, 1.0);
+    z: float = random(-1.0, 1.0);
 }
+// Declare and allocate a Random3 on the stack but don't initialize it
+v : Random3 = ---;
+// WARNING!! Undefined behavior. Could print anything.
+print("% % %\n", v.x, v.y, v.z);                 
 
-v : Vector3 = ---;
-print("% % %\n", v.x, v.y, v.z);                 // Undefined behavior, could print anything
-
-va : [100] Vector3 = ---;
-print("% % %\n", va[50].x, va[50].y, va[50].z);  // Undefined behavior, could print anything
+// Declare and allocate an array of 100 Random3 on the stack 
+// but don't initialize any of those
+va : [100] Random3 = ---;
+// WARNING!! Undefined behavior. Could print anything.
+print("% % %\n", va[50].x, va[50].y, va[50].z); 
 ```
 
 
