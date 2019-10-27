@@ -30,36 +30,55 @@ Here, `owned_a` and `owned_b` are marked as being owned by `node`, and will be a
 
 **INITIALIZATION**
 
-Member variables of a class are automatically initialized.
+By default, every data allocated on the heap or on the stack (even fields in data structures) are automatically initialized to zero.
+By doing this, Jai gives a defined consistent behavior that the programmer can leverage to reduce cognitive load even if this has a processing overload that sometimes can be superfluous.
+Do deal with those situations, Jai has the capability to explicitly define that the allocated memory is uninitialized. So the programmer has a further bit of space for potential optimization.
+
+Let see some examples:
 
 ```cpp
+// Define a data structure
 Vector3 :: struct {
     x: float;
     y: float;
     z: float;
 }
-
+// Allocate a variable on the stack
 v : Vector3;
-print("% % %\n", v.x, v.y, v.z); // Always prints "0 0 0"
+// print values
+print("v.x=%, v.y=%, v.z=%\n", v.x, v.y, v.z); 
+  
+$ v.x=0, v.y=0, v.z=0
 ```
 
-You can replace these with default initializations:
+For data structures, it is possible to mimic default constructors used in OOP languages. So Jai gives to the programmer the capability to define default special initialization values:
 
 ```cpp
-Vector3 :: struct {
-    x: float = 1;
-    y: float = 4;
-    z: float = 9;
+
+// Define a silly data structure with special initial values 
+Up3DVector :: struct {
+    x: float = 0;
+    y: float = 1;
+    z: float = 0;
 }
+// Allocate a variable on the stack
+up : Up3DVector;
+print("%-%-%\n", v.x, v.y, v.z); 
 
-v : Vector3;
-print("% % %\n", v.x, v.y, v.z); // Always prints "1 4 9"
+$ 0-1-0
 
-va : [100] Vector3;                                 // An array of 100 Vector3
-print("% % %\n", va[50].x, va[50].y, va[50].z); // Always prints "1 4 9"
+// Allocate an array on the stack
+floor_default_normals : [100,100] Up3DVector;       // A matrix of 10000 Up3DVector
+// Print the data of a specific item in the matrix
+using floor_default_normals [50,50]{
+  print("% % %\n", x, y, z);
+}
+$ 0-1-0
+
 ```
 
-Or you can block the default initialization:
+Or for special cases where the programmer knows that initialization is unnecessary or redundant it is possible to specify explicitly to do not initialize variables on allocation.
+This can be done at the data structure definition:
 
 ```cpp
 Vector3 :: struct {
@@ -72,7 +91,7 @@ v : Vector3;
 print("% % %\n", v.x, v.y, v.z); // Undefined behavior, could print anything
 ```
 
-You can also block default initialization at the variable declaration site:
+Or at variable declaration:
 
 ```cpp
 Vector3 :: struct {
@@ -82,10 +101,10 @@ Vector3 :: struct {
 }
 
 v : Vector3 = ---;
-print("% % %\n", v.x, v.y, v.z); // Undefined behavior, could print anything
+print("% % %\n", v.x, v.y, v.z);                 // Undefined behavior, could print anything
 
 va : [100] Vector3 = ---;
-print("% % %\n", va[50].x, va[50].y, va[50].z); // Undefined behavior, could print anything
+print("% % %\n", va[50].x, va[50].y, va[50].z);  // Undefined behavior, could print anything
 ```
 
-By explicitly uninitializing variables rather than explicitly initializing variables, Jai hopes to reduce cognitive load while retaining the potential for optimization.
+
