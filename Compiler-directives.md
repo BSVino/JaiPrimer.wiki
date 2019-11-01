@@ -7,6 +7,7 @@
 | #bake_constants  | Applied on polymorphic procedures to create a specific version that accepts a specific type (1)
 | #bake_arguments  | Applied on polymorphic procedures to create a specific version with a specific argument (1)
 | #c_callback      | ...
+| #char            | The first element following string has to be treated as a single character
 | #compiler        | ...
 | #complete        | ...
 | #expand          | ...
@@ -25,7 +26,7 @@
 | #program_export  | Marks a procedure as exportable from a file to the global scope
 | #run             | Run a procedure at compile time
 | #scope_file      | The declarations in the following block are restricted to the current file
-| #through         | Used in switch-like statements
+| #through         | Used in switch-like statements to group case and skip to the following
 | #type            | Used in polymorphic procedures arguments, polymorphic structs and procedure pointers (2)
 
 #### References
