@@ -27,6 +27,7 @@ return        | returns a value or a set of values form a function
 struct        | aggregated data type definition statement
 true          | boolean value
 type_of       | get the type of a variable
+type_info     | gets a type info struct for the passed type, both inferred by the passed variable or real type.
 using         | compiler instruction that imports a name in the current scope
 while         | undefined length loop iterator
 
