@@ -19,7 +19,7 @@
 | #insert          | ...
 | #intrinsic       | Use the intrinsic version of the procedure based on CPU specific instruction.
 | #load            | Load another Jai file
-| #must            | Used to mark function's return values that must be assigned to a variable
+| #must            | Used to mark function's return values that must be assigned to a variable, so their return value cannot be ignored.
 | #no_abc{}        | No array bounds checking
 | #poke_name       | ...
 | #procedure_of_call | Used to get a pointer to a specific version of an overloaded procedure (3)
