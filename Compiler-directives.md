@@ -27,7 +27,7 @@
 | #run             | Run a procedure at compile time
 | #scope_file      | The declarations in the following block are restricted to the current file
 | #through         | Used in switch-like statements to group case and skip to the following
-| #type            | Used in polymorphic procedures arguments, polymorphic structs and procedure pointers (2)
+| #type            | Helps the compiler to understand that the following statements are meant to designate types. It's used in polymorphic procedures arguments, polymorphic structs and procedure pointers (2)
 
 #### References
 1) [Youtube video 2018/06/06](https://youtu.be/y-d6GXNsbX4?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=2410)
@@ -35,8 +35,8 @@
 3) [Youtube video 2018/06/06](https://youtu.be/y-d6GXNsbX4?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=2732)
 
 
-## Notes / Game engine / Game editor
-Game engine directives for the game editor connected to the fields of entities data structures
+## Annotations
+User-defined annotations that can be attached to type definitions.
 
 |Directive         | Meaning
 |---               |---
