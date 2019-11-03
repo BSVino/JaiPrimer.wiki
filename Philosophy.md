@@ -38,10 +38,10 @@ This is nothing new, instead was really clear years ago. Fred Books stated a fam
 
 The overall result of this culture is that at present time we have super "beefy" hardware, almost everywhere filled with over-bloated Operative systems, that run super-complex user interfaces with very poor performances, assembled using a stack of layers of services, built upon almost unmaintainable aged inherited code.
 
-Jai tries to give to the programmers a more data-oriented approach to software development removing all the abstractions typical of the OOP culture implemented in many years by the modern languages like garbage collection, RAII, constructors and destructors, multiple-inheritance and deep hierarchies, polymorphism based on abstract classes, exceptions and so on.
+Jai tries to give to the programmers a more data-oriented approach to software development removing all the abstractions typical of the OOP culture implemented in many years by modern languages like encapsulation, constructors and destructors, RAII, safe memory allocation, garbage collection, polymorphism, multiple-inheritance, deep hierarchies, abstract classes, exceptions, patterns and so on. 
 
 ---
 ### Navigate 
-* [Next: Why jay?](./Why-Jai%3F)
+* [Next: Why jai?](./Why-Jai%3F)
 * [Back: Introduction](./Introduction) 
 * [Home](./) 
