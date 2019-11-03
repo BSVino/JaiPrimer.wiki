@@ -15,7 +15,7 @@ ALERT  :: 0xFFAA00;           // An hexadecimal constant
 RAW_PI :: 3.1416;             // A floating point constant
 ROLE_1 :: "Wizard";           // A static string constant
 ```
-*Style*: prefer using all upper case naming convention;
+*Style*: for constants prefer using all upper case naming convention;
 
 
 ### Variables
@@ -33,6 +33,7 @@ key         : s64;    // Signed 64 bit integer
 flags       : u8;     // Unsigned 8 bit integer
 
 // Declarations and assignments
+
 counter     : int = 0;                 // Simple signed 32 bits integer with assignment
 mode        := 10;                     // Type int automatically inferred by the compiler
 area        : float = r * r * RAW_PI;  // Single precision 32 bit floating point
@@ -41,16 +42,19 @@ message     : string = "Hello ";       // A standard native unicode 16 bit char 
 name        := "Sailor";               // Type string automatically inferred by the compiler
 
 /* Multiple declarations */
+
 // Declare two quaternions initialized with a default value by a factory function
 rot1, rot2: Quaternion = q(0, 0, 1, 0);    
 // Declare two 3D vectors both assigned to uninitialized values
 v1, v2: Vector3 = ---;                 
 ```
-*Style*: Prefer using all lower case naming convention;
+*Style*: For variables prefer using all lower case naming convention;
+
+*Note*: If not necessary avoid type declaration in assignments. Let the compiler infer the type.
 
 ### Procedures
 
-Are reusable blocks of code that might accept arguments.
+Are reusable blocks of code that could accept arguments.
 
 ```cpp
 
@@ -72,10 +76,12 @@ main_loop :: () -> void{
 ```
 Originally procedures were functions that don't return any value ( -> void ) as in C. But now you can omit the return value.
 
-*Style*: prefer using snake case naming convention for procedures and all the compound terms
+*Style*: prefer using snake case naming convention for naming procedures and all the compound terms in general
 
 ### Functions
 ```cpp
+
+In Jai functions return single or multiple values
 
 // Define a simple function
 square :: (val: float) -> float {
@@ -154,13 +160,13 @@ storage[0] = 20;
 // define a variable-length array and allocate it on the heap
 coefficients: [..] float;
 // deallocate at the end of the scope
-defer coefficients;
+defer array_free(coefficients);
 
 // define a list of constant values
 verbs: [] string (:string: "put","get","post","delete");
 
 ```
-Arrays do not automatically cast to memory pointers as in C. Because they are special data structures that contain also array size information. Functions and procedures can take array types and query for the size of the array.
+Arrays do not automatically cast to memory pointers as in C. Because they are special data structures that contain also array size information. Functions and procedures can take array types and query them for the size of the array.
 
 ```cpp
 print_int_array :: (a: [] int) {
